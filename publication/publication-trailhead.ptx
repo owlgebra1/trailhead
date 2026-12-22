@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<publication>
+  <source>
+    <directories generated="../generated-assets"/>
+  </source>
+  <common>
+    <chunking level="2"/>
+    <tableofcontents level="2"/>
+    <exercise-divisional statement="yes" hint="no" answer="yes" solution="yes"/>
+  </common>
+  <numbering><divisions level="2"/></numbering>
+  <html>
+    <css theme="default-modern" palette="blues"/>
+    <index-page ref="start-here"/>
+    <knowl example="no" example-solution="yes" exercise-divisional="no" exercise-divisional-answer="yes" exercise-divisional-solution="yes"/>
+    <search variant="default"/>
+  </html>
+</publication>

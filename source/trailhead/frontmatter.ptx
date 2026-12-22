@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<frontmatter xml:id="front">
+  <bibinfo>
+    <author><personname>University of South Carolina</personname></author>
+    <copyright>
+      <year>2026</year>
+      <holder>the Trailhead contributors</holder>
+      <shortlicense>This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0). To view a copy, visit <url href="https://creativecommons.org/licenses/by-sa/4.0/" visual="creativecommons.org/licenses/by-sa/4.0"/>.</shortlicense>
+    </copyright>
+  </bibinfo>
+  <titlepage xml:id="title-page"><titlepage-items/></titlepage>
+  <preface xml:id="start-here">
+    <title>Start Here</title>
+    <p>Trailhead is a set of short review lessons for MA 122. Each lesson reminds you of the algebra behind one part of the course. Use it when a skill feels rusty, or when your instructor points you to a lesson. You do not have to read it in order.</p>
+    <paragraphs>
+      <title>How to use a lesson</title>
+      <p><ol>
+        <li><p>Read the <term>Remember</term> box.</p></li>
+        <li><p>Try each example on paper before you open its solution.</p></li>
+        <li><p>Work the six practice questions. Then open the answers to check yourself.</p></li>
+        <li><p>If you miss two or more, read the lesson again or bring your work to office hours.</p></li>
+      </ol></p>
+      <p>Your answers are not collected or graded on this site.</p>
+    </paragraphs>
+    <paragraphs>
+      <title>Which lesson do I need?</title>
+      <p>Find the topic you are working on in MA 122, and review the lessons next to it.</p>
+        <tabular halign="left" valign="top" width="100%">
+          <col width="52%"/><col width="48%"/>
+          <row header="yes" bottom="medium"><cell><p>MA 122 topic</p></cell><cell><p>Review these lessons</p></cell></row>
+          <row bottom="minor"><cell><p>Average rate of change, average velocity, and the start of derivatives</p></cell><cell><p><xref ref="lines" text="title"/></p><p><xref ref="functions" text="title"/></p><p><xref ref="aroc" text="title"/></p></cell></row>
+          <row bottom="minor"><cell><p>Limits and the limit definition of the derivative</p></cell><cell><p><xref ref="factoring" text="title"/></p><p><xref ref="rational-expr" text="title"/></p><p><xref ref="aroc" text="title"/></p></cell></row>
+          <row bottom="minor"><cell><p>Tangent lines and interpreting the derivative</p></cell><cell><p><xref ref="lines" text="title"/></p><p><xref ref="units" text="title"/></p><p><xref ref="graphs" text="title"/></p></cell></row>
+          <row bottom="minor"><cell><p>Power rule and basic derivative rules</p></cell><cell><p><xref ref="exp-rules" text="title"/></p><p><xref ref="polynomial" text="title"/></p></cell></row>
+          <row bottom="minor"><cell><p>Product and quotient rules</p></cell><cell><p><xref ref="factoring" text="title"/></p><p><xref ref="rational-expr" text="title"/></p></cell></row>
+          <row bottom="minor"><cell><p>Chain rule</p></cell><cell><p><xref ref="composition" text="title"/></p><p><xref ref="exp-rules" text="title"/></p></cell></row>
+          <row bottom="minor"><cell><p>Derivatives of exponential and logarithmic functions</p></cell><cell><p><xref ref="e" text="title"/></p><p><xref ref="logs" text="title"/></p><p><xref ref="log-props" text="title"/></p></cell></row>
+          <row bottom="minor"><cell><p>Cost, revenue, profit, and marginal analysis</p></cell><cell><p><xref ref="modeling" text="title"/></p><p><xref ref="percent" text="title"/></p><p><xref ref="quadratic" text="title"/></p><p><xref ref="rational-fn" text="title"/></p></cell></row>
+          <row bottom="minor"><cell><p>Increasing and decreasing functions, concavity</p></cell><cell><p><xref ref="intervals" text="title"/></p><p><xref ref="poly-ineq" text="title"/></p><p><xref ref="factoring" text="title"/></p></cell></row>
+          <row bottom="minor"><cell><p>Optimization</p></cell><cell><p><xref ref="modeling" text="title"/></p><p><xref ref="quadratic" text="title"/></p><p><xref ref="solve-explog" text="title"/></p></cell></row>
+          <row bottom="minor"><cell><p>Integrals and accumulated change</p></cell><cell><p><xref ref="graphs" text="title"/></p><p><xref ref="polynomial" text="title"/></p><p><xref ref="exp-rules" text="title"/></p></cell></row>
+          <row bottom="minor"><cell><p>Consumer and producer surplus</p></cell><cell><p><xref ref="systems" text="title"/></p><p><xref ref="inverse" text="title"/></p><p><xref ref="graphs" text="title"/></p></cell></row>
+        </tabular>
+    </paragraphs>
+  </preface>
+  <preface xml:id="credits">
+    <title>Credits and License</title>
+    <p>Trailhead was written for MA 122 students. It accompanies the MA 122 textbook, which is adapted from <pubtitle>Active Calculus</pubtitle> by Matthew Boelkins. It is kept with <pubtitle>Active Prelude to Calculus</pubtitle> by Matthew Boelkins, with contributions from Christina Safranski, which is a full course in the mathematics before calculus and is free at <url href="https://activecalculus.org/prelude/" visual="activecalculus.org/prelude"/>. All of these books use the CC BY-SA 4.0 license, and so does Trailhead. You may share and adapt it if you give credit and keep the same license. The license is at <url href="https://creativecommons.org/licenses/by-sa/4.0/" visual="creativecommons.org/licenses/by-sa/4.0"/>.</p>
+  </preface>
+</frontmatter>

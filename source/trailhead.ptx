@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Trailhead: review lessons for MA 122.  Separate from the original book, main.ptx. -->
+<!-- License: Creative Commons BY-SA 4.0                                               -->
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude" xml:lang="en-US">
+  <docinfo>
+    <initialism>TH</initialism>
+    <document-id>ma122-trailhead</document-id>
+    <blurb shelf="Mathematics">Short algebra review lessons for students in MA 122.</blurb>
+    <directories external="../assets/trailhead"/>
+    <defaults><xrefs text="type-global"/></defaults>
+  </docinfo>
+  <book xml:id="trailhead">
+    <title>Trailhead</title>
+    <subtitle>Algebra Review for MA 122</subtitle>
+    <xi:include href="./trailhead/frontmatter.ptx"/>
+    <xi:include href="./trailhead/chap-quant.ptx"/>
+    <xi:include href="./trailhead/chap-algebra.ptx"/>
+    <xi:include href="./trailhead/chap-ineq.ptx"/>
+    <xi:include href="./trailhead/chap-functions.ptx"/>
+    <xi:include href="./trailhead/chap-poly.ptx"/>
+    <xi:include href="./trailhead/chap-explog.ptx"/>
+  </book>
+</pretext>

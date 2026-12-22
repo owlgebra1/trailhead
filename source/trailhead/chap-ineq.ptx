@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="chap-ineq">
+  <title>Inequalities and Absolute Value</title>
+
+  <section xml:id="intervals">
+    <title>Intervals and Absolute Value</title>
+    <introduction>
+      <p>Calculus answers such as <q>increasing on <m>(0, 4)</m></q> are written with intervals.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p><m>(a, b)</m> means <m>a \lt x \lt b</m>, and leaves out the endpoints. <m>[a, b]</m> means <m>a \le x \le b</m>, and includes them.</p></li>
+        <li><p><m>(a, \infty)</m> means <m>x \gt a</m>, and <m>(-\infty, b]</m> means <m>x \le b</m>. Always use a parenthesis next to <m>\infty</m>.</p></li>
+        <li><p>The <term>union</term> <m>A \cup B</m> contains everything in <m>A</m> or in <m>B</m>.</p></li>
+        <li><p><term>Absolute value</term> is distance from <m>0</m>: <md>|x| = \begin{cases} x, &amp; x \ge 0 \\ -x, &amp; x \lt 0. \end{cases}</md></p></li>
+        <li><p>The distance between <m>a</m> and <m>b</m> is <m>|a - b|</m>.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="intervals-example-1">
+      <statement><p>Write <q>all numbers at least <m>-2</m> but less than <m>5</m></q> as an inequality and as an interval.</p></statement>
+      <solution><p><q>At least <m>-2</m></q> includes <m>-2</m>, and <q>less than <m>5</m></q> leaves out <m>5</m>. So <m>-2 \le x \lt 5</m>, which is the interval <m>[-2, 5)</m>.</p></solution>
+    </example>
+    <example xml:id="intervals-example-2">
+      <statement><p>Solve <m>|x - 3| = 7</m>.</p></statement>
+      <solution><p>The distance from <m>x</m> to <m>3</m> is <m>7</m>, so <m>x - 3 = 7</m> or <m>x - 3 = -7</m>. The solutions are <m>x = 10</m> and <m>x = -4</m>.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>The interval <m>(2, 5)</m> looks exactly like the point <m>(2, 5)</m>. Use the surrounding words to tell which one is meant.</p>
+    </warning>
+    <exercises xml:id="intervals-practice">
+      <title>Practice</title>
+      <exercise xml:id="intervals-q1">
+        <statement><p>Write <m>x \gt 4</m> in interval notation.</p></statement>
+        <answer><p><m>(4, \infty)</m>.</p></answer>
+        <solution><p>The number <m>4</m> is not included, so use a parenthesis.</p></solution>
+      </exercise>
+      <exercise xml:id="intervals-q2">
+        <statement><p>Write <m>[-1, 6)</m> as an inequality.</p></statement>
+        <answer><p><m>-1 \le x \lt 6</m>.</p></answer>
+        <solution><p>The bracket includes <m>-1</m>, and the parenthesis leaves out <m>6</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="intervals-q3">
+        <statement><p>Write <q><m>x \le 0</m> or <m>x \gt 3</m></q> in interval notation.</p></statement>
+        <answer><p><m>(-\infty, 0] \cup (3, \infty)</m>.</p></answer>
+        <solution><p><q>Or</q> means we take the union of the two intervals.</p></solution>
+      </exercise>
+      <exercise xml:id="intervals-q4">
+        <statement><p>Compute <m>|4 - 9| - |-3|</m>.</p></statement>
+        <answer><p><m>2</m>.</p></answer>
+        <solution><p><m>|-5| - |-3| = 5 - 3 = 2</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="intervals-q5">
+        <statement><p>Solve <m>|x + 2| = 5</m>.</p></statement>
+        <answer><p><m>x = 3</m> or <m>x = -7</m>.</p></answer>
+        <solution><p><m>x + 2 = 5</m> or <m>x + 2 = -5</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="intervals-q6">
+        <statement><p>Solve <m>|2x - 1| = 9</m>.</p></statement>
+        <answer><p><m>x = 5</m> or <m>x = -4</m>.</p></answer>
+        <solution><p><m>2x - 1 = 9</m> gives <m>x = 5</m>, and <m>2x - 1 = -9</m> gives <m>x = -4</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="linear-ineq">
+    <title>Linear and Absolute Value Inequalities</title>
+    <introduction>
+      <p>You need this to answer questions such as <q>how many must we sell to make a profit?</q></p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>Solve a linear inequality like an equation, with one difference: <term>reverse the inequality sign when you multiply or divide by a negative number</term>.</p></li>
+        <li><p>If <m>c \gt 0</m>, then <m>|x - a| \lt c</m> means <m>-c \lt x - a \lt c</m>. This is one interval, centered at <m>a</m>.</p></li>
+        <li><p>If <m>c \gt 0</m>, then <m>|x - a| \gt c</m> means <m>x - a \lt -c</m> <term>or</term> <m>x - a \gt c</m>. This is two separate pieces.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="linear-ineq-example-1">
+      <statement><p>Solve <m>7 - 3x \le 19</m>.</p></statement>
+      <solution><p>Subtract <m>7</m>: <m>-3x \le 12</m>. Divide by <m>-3</m> and reverse the sign: <m>x \ge -4</m>. In interval notation, <m>[-4, \infty)</m>.</p></solution>
+    </example>
+    <example xml:id="linear-ineq-example-2">
+      <statement><p>A part must be within <m>0.2</m> cm of <m>5</m> cm. Write this with absolute value, and give the interval of acceptable lengths.</p></statement>
+      <solution><p>The distance from <m>x</m> to <m>5</m> is at most <m>0.2</m>, so <m>|x - 5| \le 0.2</m>. Then <m>-0.2 \le x - 5 \le 0.2</m>, so <m>4.8 \le x \le 5.2</m>, or <m>[4.8, 5.2]</m>.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>Do not write <m>|x| \gt 3</m> as <m>-3 \gt x \gt 3</m>. No number is both less than <m>-3</m> and greater than <m>3</m>. Write two separate inequalities joined by <q>or.</q></p>
+    </warning>
+    <exercises xml:id="linear-ineq-practice">
+      <title>Practice</title>
+      <exercise xml:id="linear-ineq-q1">
+        <statement><p>Solve <m>4x - 5 \gt 11</m>.</p></statement>
+        <answer><p><m>(4, \infty)</m>.</p></answer>
+        <solution><p><m>4x \gt 16</m>, so <m>x \gt 4</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="linear-ineq-q2">
+        <statement><p>Solve <m>2 - 5x \ge 17</m>.</p></statement>
+        <answer><p><m>(-\infty, -3]</m>.</p></answer>
+        <solution><p><m>-5x \ge 15</m>. Divide by <m>-5</m> and reverse the sign: <m>x \le -3</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="linear-ineq-q3">
+        <statement><p>Solve <m>-1 \lt 2x + 3 \le 9</m>.</p></statement>
+        <answer><p><m>(-2, 3]</m>.</p></answer>
+        <solution><p>Subtract <m>3</m> from all three parts: <m>-4 \lt 2x \le 6</m>. Divide by <m>2</m>: <m>-2 \lt x \le 3</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="linear-ineq-q4">
+        <statement><p>Solve <m>|x - 6| \lt 2</m>.</p></statement>
+        <answer><p><m>(4, 8)</m>.</p></answer>
+        <solution><p><m>-2 \lt x - 6 \lt 2</m>, so <m>4 \lt x \lt 8</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="linear-ineq-q5">
+        <statement><p>Solve <m>|x + 1| \ge 4</m>.</p></statement>
+        <answer><p><m>(-\infty, -5] \cup [3, \infty)</m>.</p></answer>
+        <solution><p><m>x + 1 \le -4</m> or <m>x + 1 \ge 4</m>, so <m>x \le -5</m> or <m>x \ge 3</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="linear-ineq-q6">
+        <statement><p>Cost is <m>C(q) = 300 + 4q</m> and revenue is <m>R(q) = 10q</m>. For which quantities is there a profit?</p></statement>
+        <answer><p><m>q \gt 50</m>.</p></answer>
+        <solution><p>We need <m>10q \gt 300 + 4q</m>, so <m>6q \gt 300</m> and <m>q \gt 50</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="poly-ineq">
+    <title>Polynomial and Rational Inequalities</title>
+    <introduction>
+      <p>This is the sign chart method. You will use it to find where a derivative is positive or negative.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>Move everything to one side so that the other side is <m>0</m>, and factor.</p></li>
+        <li><p><term>Boundary points</term> are where the expression equals <m>0</m> or where a denominator equals <m>0</m>. They split the number line into intervals.</p></li>
+        <li><p>The sign cannot change inside one of these intervals, so test one number in each.</p></li>
+        <li><p>Include a point where the expression is <m>0</m> only if the inequality is <m>\le</m> or <m>\ge</m>. Never include a point where a denominator is <m>0</m>.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="poly-ineq-example-1">
+      <statement><p>Solve <m>x^2 - x - 6 \lt 0</m>.</p></statement>
+      <solution><p>Factor: <m>(x - 3)(x + 2) \lt 0</m>. The boundary points are <m>x = -2</m> and <m>x = 3</m>. Test one number in each interval: at <m>x = -3</m> the value is <m>6</m> (positive), at <m>x = 0</m> it is <m>-6</m> (negative), and at <m>x = 4</m> it is <m>6</m> (positive). The solution is <m>(-2, 3)</m>.</p></solution>
+    </example>
+    <example xml:id="poly-ineq-example-2">
+      <statement><p>Solve <m>\dfrac{x - 4}{x + 1} \ge 0</m>.</p></statement>
+      <solution><p>The numerator is <m>0</m> at <m>x = 4</m> and the denominator is <m>0</m> at <m>x = -1</m>. At <m>x = -2</m> the value is <m>6</m> (positive), at <m>x = 0</m> it is <m>-4</m> (negative), and at <m>x = 5</m> it is <m>\frac{1}{6}</m> (positive). Include <m>4</m> but not <m>-1</m>: the solution is <m>(-\infty, -1) \cup [4, \infty)</m>.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>Do not multiply both sides by a denominator that contains <m>x</m>. You do not know its sign, so you do not know whether to reverse the inequality.</p>
+    </warning>
+    <exercises xml:id="poly-ineq-practice">
+      <title>Practice</title>
+      <exercise xml:id="poly-ineq-q1">
+        <statement><p>Solve <m>(x - 1)(x - 5) \gt 0</m>.</p></statement>
+        <answer><p><m>(-\infty, 1) \cup (5, \infty)</m>.</p></answer>
+        <solution><p>The signs are positive, negative, positive on the three intervals.</p></solution>
+      </exercise>
+      <exercise xml:id="poly-ineq-q2">
+        <statement><p>Solve <m>x^2 \le 9</m>.</p></statement>
+        <answer><p><m>[-3, 3]</m>.</p></answer>
+        <solution><p><m>x^2 - 9 = (x - 3)(x + 3) \le 0</m>, which holds between the boundary points.</p></solution>
+      </exercise>
+      <exercise xml:id="poly-ineq-q3">
+        <statement><p>Solve <m>x^2 + 2x - 8 \ge 0</m>.</p></statement>
+        <answer><p><m>(-\infty, -4] \cup [2, \infty)</m>.</p></answer>
+        <solution><p><m>(x + 4)(x - 2) \ge 0</m>, which holds outside the boundary points.</p></solution>
+      </exercise>
+      <exercise xml:id="poly-ineq-q4">
+        <statement><p>Solve <m>\dfrac{x + 2}{x - 3} \lt 0</m>.</p></statement>
+        <answer><p><m>(-2, 3)</m>.</p></answer>
+        <solution><p>The boundary points are <m>-2</m> and <m>3</m>. The quotient is negative only between them.</p></solution>
+      </exercise>
+      <exercise xml:id="poly-ineq-q5">
+        <statement><p>A derivative is <m>f'(x) = 3x(x - 4)</m>. Where is it negative?</p></statement>
+        <answer><p><m>(0, 4)</m>.</p></answer>
+        <solution><p>The boundary points are <m>0</m> and <m>4</m>. At <m>x = 1</m>, the value is <m>3(1)(-3) = -9</m>, which is negative.</p></solution>
+      </exercise>
+      <exercise xml:id="poly-ineq-q6">
+        <statement><p>Profit is <m>P(q) = -q^2 + 70q - 1000</m>. For which quantities is profit positive?</p></statement>
+        <answer><p><m>20 \lt q \lt 50</m>.</p></answer>
+        <solution><p><m>P(q) = -(q - 20)(q - 50)</m>, which is positive between <m>20</m> and <m>50</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+</chapter>

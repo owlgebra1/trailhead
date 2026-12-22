@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="chap-explog">
+  <title>Exponents and Logarithms</title>
+
+  <section xml:id="exp-rules">
+    <title>Exponent Rules</title>
+    <introduction>
+      <p>You will rewrite roots and fractions as powers so that you can use the power rule.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p><m>a^m \cdot a^n = a^{m+n}</m>, <m>\quad \dfrac{a^m}{a^n} = a^{m-n}</m>, <m>\quad (a^m)^n = a^{mn}</m></p></li>
+        <li><p><m>(ab)^n = a^n b^n</m>, <m>\quad \left(\dfrac{a}{b}\right)^n = \dfrac{a^n}{b^n}</m></p></li>
+        <li><p><m>a^0 = 1</m>, <m>\quad a^{-n} = \dfrac{1}{a^n}</m>, when <m>a \ne 0</m></p></li>
+        <li><p><m>a^{1/n} = \sqrt[n]{a}</m>, <m>\quad a^{m/n} = \sqrt[n]{a^m}</m>, when <m>a \gt 0</m></p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="exp-rules-example-1">
+      <statement><p>Write <m>\dfrac{5}{x^3} + 4\sqrt{x}</m> using powers of <m>x</m>, ready for the power rule.</p></statement>
+      <solution><p><m>\frac{1}{x^3} = x^{-3}</m> and <m>\sqrt{x} = x^{1/2}</m>, so the expression is <m>5x^{-3} + 4x^{1/2}</m>.</p></solution>
+    </example>
+    <example xml:id="exp-rules-example-2">
+      <statement><p>Simplify <m>\dfrac{(2x^3)^2}{8x^4}</m>.</p></statement>
+      <solution><p><m>(2x^3)^2 = 4x^6</m>, so <md>\frac{4x^6}{8x^4} = \frac{x^2}{2}.</md></p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>In <m>5x^{-3}</m> the exponent applies only to <m>x</m>. It equals <m>\frac{5}{x^3}</m>, not <m>\frac{1}{5x^3}</m>.</p>
+    </warning>
+    <exercises xml:id="exp-rules-practice">
+      <title>Practice</title>
+      <exercise xml:id="exp-rules-q1">
+        <statement><p>Simplify <m>x^5 \cdot x^{-2}</m>.</p></statement>
+        <answer><p><m>x^3</m>.</p></answer>
+        <solution><p>Add the exponents: <m>5 + (-2) = 3</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="exp-rules-q2">
+        <statement><p>Write <m>\frac{1}{\sqrt{x}}</m> as a power of <m>x</m>.</p></statement>
+        <answer><p><m>x^{-1/2}</m>.</p></answer>
+        <solution><p><m>\sqrt{x} = x^{1/2}</m>, and the reciprocal makes the exponent negative.</p></solution>
+      </exercise>
+      <exercise xml:id="exp-rules-q3">
+        <statement><p>Evaluate <m>8^{2/3}</m>.</p></statement>
+        <answer><p><m>4</m>.</p></answer>
+        <solution><p><m>\left(\sqrt[3]{8}\right)^2 = 2^2 = 4</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="exp-rules-q4">
+        <statement><p>Evaluate <m>\left(\frac{2}{3}\right)^{-2}</m>.</p></statement>
+        <answer><p><m>\frac{9}{4}</m>.</p></answer>
+        <solution><p>The negative exponent flips the fraction: <m>\left(\frac{3}{2}\right)^2 = \frac{9}{4}</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="exp-rules-q5">
+        <statement><p>Write <m>x\sqrt{x}</m> as a single power of <m>x</m>.</p></statement>
+        <answer><p><m>x^{3/2}</m>.</p></answer>
+        <solution><p><m>x^1 \cdot x^{1/2} = x^{3/2}</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="exp-rules-q6">
+        <statement><p>Simplify <m>(e^x)^2 \cdot e^{3}</m>.</p></statement>
+        <answer><p><m>e^{2x + 3}</m>.</p></answer>
+        <solution><p><m>e^{2x} \cdot e^3 = e^{2x + 3}</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="exp-fn">
+    <title>Exponential Functions</title>
+    <introduction>
+      <p>Exponential functions describe anything that grows or shrinks by the same percent in each period.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>An <term>exponential function</term> has the form <m>f(t) = a \cdot b^t</m>, with <m>a \ne 0</m>, <m>b \gt 0</m>, and <m>b \ne 1</m>. Here <m>a</m> is the starting value, <m>f(0)</m>.</p></li>
+        <li><p>If <m>a \gt 0</m> and <m>b \gt 1</m>, the function <term>grows</term>. If <m>a \gt 0</m> and <m>0 \lt b \lt 1</m>, it <term>decays</term>.</p></li>
+        <li><p>The base <m>b</m> is the <term>growth factor</term>. If the quantity changes by <m>r</m> (as a decimal) in each period, then <m>b = 1 + r</m>.</p></li>
+        <li><p>The graph of <m>y = b^t</m> has the horizontal asymptote <m>y = 0</m> and never touches it.</p></li>
+      </ul></p>
+    </assemblage>
+    <figure xml:id="fig-expo">
+      <caption>Exponential growth and decay</caption>
+      <image source="expo" width="60%">
+        <description><p>Two curves that cross at (0, 1).  The solid curve y = 2 to the x rises from left to right.  The dashed curve y = one half to the x falls from left to right.  Both stay above the horizontal axis.</p></description>
+      </image>
+    </figure>
+    <example xml:id="exp-fn-example-1">
+      <statement><p>A car worth $24,000 loses 15% of its value each year. Write its value after <m>t</m> years, and find the value after 3 years.</p></statement>
+      <solution><p>The growth factor is <m>1 - 0.15 = 0.85</m>, so <m>V(t) = 24000(0.85)^t</m>. After 3 years, <m>V(3) = 24000(0.85)^3 = 14739</m>, or $14,739.</p></solution>
+    </example>
+    <example xml:id="exp-fn-example-2">
+      <statement><p>Find <m>f(t) = a \cdot b^t</m> if <m>f(0) = 5</m> and <m>f(2) = 45</m>.</p></statement>
+      <solution><p><m>a = 5</m>. Then <m>5b^2 = 45</m>, so <m>b^2 = 9</m>. Since <m>b \gt 0</m>, <m>b = 3</m>. So <m>f(t) = 5 \cdot 3^t</m>.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p><m>x^2</m> and <m>2^x</m> are different kinds of functions. In a power function the variable is the base, and in an exponential function it is the exponent. They have different derivative rules.</p>
+    </warning>
+    <exercises xml:id="exp-fn-practice">
+      <title>Practice</title>
+      <exercise xml:id="exp-fn-q1">
+        <statement><p>Is <m>f(t) = 200(1.08)^t</m> growing or decaying, and by what percent per period?</p></statement>
+        <answer><p>Growing by 8%.</p></answer>
+        <solution><p>The growth factor is <m>1.08 = 1 + 0.08</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="exp-fn-q2">
+        <statement><p>Is <m>f(t) = 60(0.93)^t</m> growing or decaying, and by what percent per period?</p></statement>
+        <answer><p>Decaying by 7%.</p></answer>
+        <solution><p><m>0.93 = 1 - 0.07</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="exp-fn-q3">
+        <statement><p>Evaluate <m>f(t) = 3 \cdot 2^t</m> at <m>t = 0</m>, <m>t = 4</m>, and <m>t = -1</m>.</p></statement>
+        <answer><p><m>3</m>, <m>48</m>, and <m>\frac{3}{2}</m>.</p></answer>
+        <solution><p><m>3 \cdot 1</m>, <m>3 \cdot 16</m>, and <m>3 \cdot \frac{1}{2}</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="exp-fn-q4">
+        <statement><p>A culture of 500 bacteria doubles every hour. How many are there after 5 hours?</p></statement>
+        <answer><p>16,000.</p></answer>
+        <solution><p><m>500 \cdot 2^5 = 500 \cdot 32 = 16000</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="exp-fn-q5">
+        <statement><p>Find <m>f(t) = a \cdot b^t</m> if <m>f(0) = 80</m> and <m>f(1) = 60</m>.</p></statement>
+        <answer><p><m>f(t) = 80(0.75)^t</m>.</p></answer>
+        <solution><p><m>b = \frac{60}{80} = 0.75</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="exp-fn-q6">
+        <statement><p>Which grows more in one year, $1000 at 6% per year or $1000 plus $55 per year?</p></statement>
+        <answer><p>6% per year.</p></answer>
+        <solution><p>6% of $1000 is $60, which is more than $55.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="e">
+    <title>The Number e and Compound Interest</title>
+    <introduction>
+      <p>The function <m>e^x</m> is its own derivative, so it appears more often in calculus than any other exponential function.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p><m>e \approx 2.71828</m> is a constant, like <m>\pi \approx 3.14159</m>. The function <m>f(x) = e^x</m> is the <term>natural exponential function</term>.</p></li>
+        <li><p>All the exponent rules work for <m>e</m>. In particular, <m>e^0 = 1</m>, and <m>e^x \gt 0</m> for every <m>x</m>.</p></li>
+        <li><p><term>Compound interest:</term> $<m>P</m> at annual rate <m>r</m>, compounded <m>n</m> times per year for <m>t</m> years, grows to <md>A = P\left(1 + \frac{r}{n}\right)^{nt}.</md></p></li>
+        <li><p><term>Continuous compounding:</term> <m>A = Pe^{rt}</m>.</p></li>
+        <li><p><m>f(t) = ae^{kt}</m> with <m>a \gt 0</m> grows if <m>k \gt 0</m> and decays if <m>k \lt 0</m>.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="e-example-1">
+      <statement><p>You invest $2000 at 6% per year for 5 years. Compare monthly and continuous compounding.</p></statement>
+      <solution><p>Monthly: <m>A = 2000\left(1 + \frac{0.06}{12}\right)^{60} \approx 2697.70</m>. Continuous: <m>A = 2000e^{0.06(5)} = 2000e^{0.3} \approx 2699.72</m>. Continuous compounding earns about $2 more.</p></solution>
+    </example>
+    <example xml:id="e-example-2">
+      <statement><p>Simplify <m>\dfrac{e^{5x}}{e^{2x}}</m> and evaluate the result at <m>x = 0</m>.</p></statement>
+      <solution><p>Subtract the exponents: <m>e^{5x - 2x} = e^{3x}</m>. At <m>x = 0</m> this is <m>e^0 = 1</m>.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>On a calculator, put the whole exponent in parentheses: enter e^(0.06<em>5), not e^0.06</em>5.</p>
+    </warning>
+    <exercises xml:id="e-practice">
+      <title>Practice</title>
+      <exercise xml:id="e-q1">
+        <statement><p>Evaluate <m>4e^0 - 1</m>.</p></statement>
+        <answer><p><m>3</m>.</p></answer>
+        <solution><p><m>e^0 = 1</m>, so <m>4 - 1 = 3</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="e-q2">
+        <statement><p>Simplify <m>e^{x} \cdot e^{-x}</m>.</p></statement>
+        <answer><p><m>1</m>.</p></answer>
+        <solution><p><m>e^{x - x} = e^0 = 1</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="e-q3">
+        <statement><p>Find the value of $1500 after 4 years at 5% compounded continuously.</p></statement>
+        <answer><p>$1832.10.</p></answer>
+        <solution><p><m>1500e^{0.05(4)} = 1500e^{0.2} \approx 1832.10</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="e-q4">
+        <statement><p>Find the value of $1500 after 4 years at 5% compounded once a year.</p></statement>
+        <answer><p>$1823.26.</p></answer>
+        <solution><p><m>1500(1.05)^4 \approx 1823.26</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="e-q5">
+        <statement><p>Does <m>f(t) = 90e^{-0.2t}</m> grow or decay? What is its starting value?</p></statement>
+        <answer><p>It decays from <m>90</m>.</p></answer>
+        <solution><p><m>k = -0.2</m> is negative, and <m>f(0) = 90e^0 = 90</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="e-q6">
+        <statement><p>Solve <m>x e^x = 0</m>.</p></statement>
+        <answer><p><m>x = 0</m>.</p></answer>
+        <solution><p><m>e^x</m> is never <m>0</m>, so the only solution comes from <m>x = 0</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="logs">
+    <title>Logarithms</title>
+    <introduction>
+      <p>Logarithms let you solve for an exponent, such as the time an investment takes to double.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p><m>\log_b(x)</m> is the exponent you put on <m>b</m> to get <m>x</m>: <md>y = \log_b(x) \quad \text{means} \quad b^y = x.</md></p></li>
+        <li><p>The <term>natural logarithm</term> is <m>\ln(x) = \log_e(x)</m>. The <term>common logarithm</term> is <m>\log(x) = \log_{10}(x)</m>.</p></li>
+        <li><p>Logs and exponentials undo each other: <m>\ln(e^x) = x</m> for every <m>x</m>, and <m>e^{\ln(x)} = x</m> for <m>x \gt 0</m>.</p></li>
+        <li><p><m>\ln(1) = 0</m> and <m>\ln(e) = 1</m>.</p></li>
+        <li><p>The domain of <m>\ln(x)</m> is <m>x \gt 0</m>. You cannot take the log of <m>0</m> or of a negative number.</p></li>
+      </ul></p>
+    </assemblage>
+    <figure xml:id="fig-explog">
+      <caption><m>y = e^x</m> and <m>y = \ln(x)</m> are inverses</caption>
+      <image source="explog" width="60%">
+        <description><p>The curves y = e to the x and y = ln(x), with the dashed line y = x between them.  Each curve is the mirror image of the other across that line.</p></description>
+      </image>
+    </figure>
+    <example xml:id="logs-example-1">
+      <statement><p>Evaluate <m>\log_2(32)</m> and <m>\ln\left(\frac{1}{e^2}\right)</m>.</p></statement>
+      <solution><p><m>2^5 = 32</m>, so <m>\log_2(32) = 5</m>. Since <m>\frac{1}{e^2} = e^{-2}</m>, <m>\ln\left(\frac{1}{e^2}\right) = -2</m>.</p></solution>
+    </example>
+    <example xml:id="logs-example-2">
+      <statement><p>Rewrite <m>e^{0.4t} = 7</m> as a logarithm equation, and solve for <m>t</m>.</p></statement>
+      <solution><p><m>0.4t = \ln(7)</m>, so <m>t = \frac{\ln(7)}{0.4} \approx 4.865</m>.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p><m>\ln(x)</m> is negative when <m>0 \lt x \lt 1</m>. That is allowed. It is the <em>input</em> that must be positive.</p>
+    </warning>
+    <exercises xml:id="logs-practice">
+      <title>Practice</title>
+      <exercise xml:id="logs-q1">
+        <statement><p>Evaluate <m>\log_3(81)</m>.</p></statement>
+        <answer><p><m>4</m>.</p></answer>
+        <solution><p><m>3^4 = 81</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="logs-q2">
+        <statement><p>Evaluate <m>\log_{10}(0.001)</m>.</p></statement>
+        <answer><p><m>-3</m>.</p></answer>
+        <solution><p><m>10^{-3} = 0.001</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="logs-q3">
+        <statement><p>Simplify <m>\ln(e^{5x})</m>.</p></statement>
+        <answer><p><m>5x</m>.</p></answer>
+        <solution><p>The natural log undoes the natural exponential.</p></solution>
+      </exercise>
+      <exercise xml:id="logs-q4">
+        <statement><p>Simplify <m>e^{\ln(9)}</m>.</p></statement>
+        <answer><p><m>9</m>.</p></answer>
+        <solution><p>The natural exponential undoes the natural log.</p></solution>
+      </exercise>
+      <exercise xml:id="logs-q5">
+        <statement><p>Find the domain of <m>f(x) = \ln(x - 6)</m>.</p></statement>
+        <answer><p><m>(6, \infty)</m>.</p></answer>
+        <solution><p>We need <m>x - 6 \gt 0</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="logs-q6">
+        <statement><p>Write <m>\ln(x) = 3</m> as an exponential equation, and give <m>x</m>.</p></statement>
+        <answer><p><m>x = e^3 \approx 20.09</m>.</p></answer>
+        <solution><p><m>\ln(x) = 3</m> means <m>e^3 = x</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="log-props">
+    <title>Properties of Logarithms</title>
+    <introduction>
+      <p>These rules turn products into sums, which often makes a derivative much easier.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>For <m>A \gt 0</m> and <m>B \gt 0</m>:</p></li>
+        <li><p><term>Product:</term> <m>\ln(AB) = \ln(A) + \ln(B)</m></p></li>
+        <li><p><term>Quotient:</term> <m>\ln\left(\dfrac{A}{B}\right) = \ln(A) - \ln(B)</m></p></li>
+        <li><p><term>Power:</term> <m>\ln(A^n) = n\ln(A)</m></p></li>
+        <li><p><term>Change of base:</term> <m>\log_b(A) = \dfrac{\ln(A)}{\ln(b)}</m></p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="log-props-example-1">
+      <statement><p>Expand <m>\ln\left(\dfrac{x^3}{y\sqrt{z}}\right)</m>, where <m>x</m>, <m>y</m>, and <m>z</m> are positive.</p></statement>
+      <solution><p><md>\ln(x^3) - \ln\left(y z^{1/2}\right) = 3\ln(x) - \ln(y) - \tfrac{1}{2}\ln(z).</md></p></solution>
+    </example>
+    <example xml:id="log-props-example-2">
+      <statement><p>Write <m>2\ln(x) + \ln(5) - \ln(x + 1)</m> as a single logarithm, for <m>x \gt 0</m>.</p></statement>
+      <solution><p><md>\ln(x^2) + \ln(5) - \ln(x + 1) = \ln\left(\frac{5x^2}{x + 1}\right).</md></p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>There is no rule for the log of a sum: <m>\ln(A + B)</m> is <em>not</em> <m>\ln(A) + \ln(B)</m>.</p>
+    </warning>
+    <exercises xml:id="log-props-practice">
+      <title>Practice</title>
+      <exercise xml:id="log-props-q1">
+        <statement><p>Expand <m>\ln(7x)</m>, for <m>x \gt 0</m>.</p></statement>
+        <answer><p><m>\ln(7) + \ln(x)</m>.</p></answer>
+        <solution><p>Use the product rule for logs.</p></solution>
+      </exercise>
+      <exercise xml:id="log-props-q2">
+        <statement><p>Expand <m>\ln\left(\frac{x^4}{3}\right)</m>, for <m>x \gt 0</m>.</p></statement>
+        <answer><p><m>4\ln(x) - \ln(3)</m>.</p></answer>
+        <solution><p>Use the quotient rule and then the power rule.</p></solution>
+      </exercise>
+      <exercise xml:id="log-props-q3">
+        <statement><p>Write <m>\ln(12) - \ln(4)</m> as a single logarithm.</p></statement>
+        <answer><p><m>\ln(3)</m>.</p></answer>
+        <solution><p><m>\ln\left(\frac{12}{4}\right) = \ln(3)</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="log-props-q4">
+        <statement><p>Write <m>3\ln(2) + \ln(5)</m> as a single logarithm.</p></statement>
+        <answer><p><m>\ln(40)</m>.</p></answer>
+        <solution><p><m>\ln(2^3) + \ln(5) = \ln(8 \cdot 5)</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="log-props-q5">
+        <statement><p>Use natural logs to approximate <m>\log_2(10)</m>.</p></statement>
+        <answer><p>About <m>3.322</m>.</p></answer>
+        <solution><p><m>\frac{\ln(10)}{\ln(2)} \approx 3.322</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="log-props-q6">
+        <statement><p>If <m>\ln(a) = 2</m> and <m>\ln(b) = 5</m>, find <m>\ln(a^3 b)</m>.</p></statement>
+        <answer><p><m>11</m>.</p></answer>
+        <solution><p><m>3\ln(a) + \ln(b) = 6 + 5 = 11</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="solve-explog">
+    <title>Solving Exponential and Logarithmic Equations</title>
+    <introduction>
+      <p>You need this to find break-even points, doubling times, and critical numbers of exponential models.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p><term>The variable is in an exponent:</term> get the exponential alone on one side, then take <m>\ln</m> of both sides.</p></li>
+        <li><p><term>The variable is inside a log:</term> get the log alone, then raise <m>e</m> to both sides.</p></li>
+        <li><p>Check your answers in log equations. Every log in the original equation must have a positive input.</p></li>
+        <li><p><term>Doubling time</term> for <m>Pe^{rt}</m>: solve <m>e^{rt} = 2</m> to get <m>t = \dfrac{\ln(2)}{r}</m>.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="solve-explog-example-1">
+      <statement><p>Solve <m>5 \cdot 3^x = 60</m>.</p></statement>
+      <solution><p>Divide by <m>5</m>: <m>3^x = 12</m>. Take <m>\ln</m> of both sides: <m>x\ln(3) = \ln(12)</m>, so <m>x = \frac{\ln(12)}{\ln(3)} \approx 2.262</m>.</p></solution>
+    </example>
+    <example xml:id="solve-explog-example-2">
+      <statement><p>Solve <m>\ln(x) + \ln(x - 3) = \ln(10)</m>.</p></statement>
+      <solution><p>Combine the logs: <m>\ln(x(x - 3)) = \ln(10)</m>, so <m>x^2 - 3x = 10</m>. Then <m>(x - 5)(x + 2) = 0</m>, so <m>x = 5</m> or <m>x = -2</m>. But <m>\ln(-2)</m> is not defined, so the only solution is <m>x = 5</m>.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>Get the exponential alone <em>before</em> you take the log. <m>\ln(5 \cdot 3^x)</m> is not <m>x\ln(15)</m>.</p>
+    </warning>
+    <exercises xml:id="solve-explog-practice">
+      <title>Practice</title>
+      <exercise xml:id="solve-explog-q1">
+        <statement><p>Solve <m>e^{2x} = 9</m>.</p></statement>
+        <answer><p><m>x = \ln(3)</m>.</p></answer>
+        <solution><p><m>2x = \ln(9)</m>, so <m>x = \frac{\ln(9)}{2} = \frac{2\ln(3)}{2} = \ln(3) \approx 1.099</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="solve-explog-q2">
+        <statement><p>Solve <m>4e^{-0.5t} = 1</m>.</p></statement>
+        <answer><p><m>t = 2\ln(4) \approx 2.773</m>.</p></answer>
+        <solution><p><m>e^{-0.5t} = 0.25</m>, so <m>-0.5t = \ln(0.25) = -\ln(4)</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="solve-explog-q3">
+        <statement><p>Solve <m>\ln(2x - 1) = 0</m>.</p></statement>
+        <answer><p><m>x = 1</m>.</p></answer>
+        <solution><p><m>2x - 1 = e^0 = 1</m>, so <m>x = 1</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="solve-explog-q4">
+        <statement><p>How long does it take money to double at 7% compounded continuously?</p></statement>
+        <answer><p>About 9.9 years.</p></answer>
+        <solution><p><m>t = \frac{\ln(2)}{0.07} \approx 9.90</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="solve-explog-q5">
+        <statement><p>A population is <m>P(t) = 800(1.03)^t</m> after <m>t</m> years. When does it reach 1200?</p></statement>
+        <answer><p>After about 13.7 years.</p></answer>
+        <solution><p><m>(1.03)^t = 1.5</m>, so <m>t = \frac{\ln(1.5)}{\ln(1.03)} \approx 13.72</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="solve-explog-q6">
+        <statement><p>Marginal cost is <m>2 + 0.5e^{0.1q}</m> and price is <m>12</m>. Find the quantity where they are equal.</p></statement>
+        <answer><p><m>q = 10\ln(20) \approx 29.96</m>.</p></answer>
+        <solution><p><m>0.5e^{0.1q} = 10</m>, so <m>e^{0.1q} = 20</m> and <m>0.1q = \ln(20)</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+</chapter>

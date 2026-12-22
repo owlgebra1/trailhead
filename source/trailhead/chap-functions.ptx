@@ -1,0 +1,510 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="chap-functions">
+  <title>Functions</title>
+
+  <section xml:id="functions">
+    <title>Functions</title>
+    <introduction>
+      <p>Function notation is the language of the whole course.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>A <term>function</term> assigns exactly one output to each allowed input. We write <m>f(x)</m> for the output when the input is <m>x</m>.</p></li>
+        <li><p>The <term>domain</term> is the set of allowed inputs. The <term>range</term> is the set of outputs.</p></li>
+        <li><p>For a formula, leave out inputs that cause division by <m>0</m>, an even root of a negative number, or a logarithm of a number that is not positive.</p></li>
+        <li><p>To evaluate, replace <em>every</em> <m>x</m> with the input, in parentheses.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="functions-example-1">
+      <statement><p>Let <m>f(x) = x^2 - 3x</m>. Find <m>f(-2)</m> and <m>f(a + 1)</m>.</p></statement>
+      <solution><p><m>f(-2) = (-2)^2 - 3(-2) = 4 + 6 = 10</m>. For the second, <md>f(a+1) = (a+1)^2 - 3(a+1) = a^2 + 2a + 1 - 3a - 3 = a^2 - a - 2.</md></p></solution>
+    </example>
+    <example xml:id="functions-example-2">
+      <statement><p>Find the domain of <m>g(x) = \dfrac{\sqrt{x - 1}}{x - 5}</m>.</p></statement>
+      <solution><p>The square root needs <m>x - 1 \ge 0</m>, so <m>x \ge 1</m>. The denominator needs <m>x \ne 5</m>. The domain is <m>[1, 5) \cup (5, \infty)</m>.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p><m>f(a + h)</m> is not the same as <m>f(a) + h</m>. Put all of <m>a + h</m> in for <m>x</m>.</p>
+    </warning>
+    <exercises xml:id="functions-practice">
+      <title>Practice</title>
+      <exercise xml:id="functions-q1">
+        <statement><p>Let <m>f(x) = 2x^2 - x + 4</m>. Find <m>f(3)</m>.</p></statement>
+        <answer><p><m>19</m>.</p></answer>
+        <solution><p><m>2(9) - 3 + 4 = 19</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="functions-q2">
+        <statement><p>Let <m>f(x) = 5 - x^2</m>. Find <m>f(-3)</m>.</p></statement>
+        <answer><p><m>-4</m>.</p></answer>
+        <solution><p><m>5 - (-3)^2 = 5 - 9 = -4</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="functions-q3">
+        <statement><p>Let <m>f(x) = x^2</m>. Find and simplify <m>f(3 + h) - f(3)</m>.</p></statement>
+        <answer><p><m>6h + h^2</m>.</p></answer>
+        <solution><p><m>(3 + h)^2 - 9 = 9 + 6h + h^2 - 9 = 6h + h^2</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="functions-q4">
+        <statement><p>Find the domain of <m>f(x) = \dfrac{x}{x^2 - 9}</m>.</p></statement>
+        <answer><p>All real numbers except <m>3</m> and <m>-3</m>.</p></answer>
+        <solution><p><m>x^2 - 9 = 0</m> when <m>x = \pm 3</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="functions-q5">
+        <statement><p>Find the domain of <m>f(x) = \sqrt{10 - 2x}</m>.</p></statement>
+        <answer><p><m>(-\infty, 5]</m>.</p></answer>
+        <solution><p>We need <m>10 - 2x \ge 0</m>, so <m>x \le 5</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="functions-q6">
+        <statement><p>Revenue is <m>R(q) = 40q - 0.5q^2</m>. Find <m>R(20)</m> and say what it means.</p></statement>
+        <answer><p>$600 of revenue from selling 20 items.</p></answer>
+        <solution><p><m>R(20) = 800 - 0.5(400) = 600</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="graphing">
+    <title>Graphing</title>
+    <introduction>
+      <p>A quick, correct sketch helps you catch mistakes before you turn in your work.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>The graph of <m>f</m> is the set of all points <m>(x, f(x))</m>.</p></li>
+        <li><p><term>Vertical line test:</term> a curve is the graph of a function if no vertical line meets it more than once.</p></li>
+        <li><p>To find the <term><m>y</m>-intercept</term>, compute <m>f(0)</m>. To find the <term><m>x</m>-intercepts</term>, solve <m>f(x) = 0</m>.</p></li>
+        <li><p>Know the basic shapes: <m>x</m> (a line), <m>x^2</m> (a U shape), <m>x^3</m>, <m>\sqrt{x}</m> (starts at the origin), <m>|x|</m> (a V shape), and <m>\frac{1}{x}</m> (two separate branches).</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="graphing-example-1">
+      <statement><p>Find the intercepts of <m>f(x) = x^2 - 4x + 3</m>.</p></statement>
+      <solution><p><m>f(0) = 3</m>, so the <m>y</m>-intercept is <m>(0, 3)</m>. Solving <m>x^2 - 4x + 3 = (x - 1)(x - 3) = 0</m> gives the <m>x</m>-intercepts <m>(1, 0)</m> and <m>(3, 0)</m>.</p></solution>
+    </example>
+    <example xml:id="graphing-example-2">
+      <statement><p>You graph <m>C(q) = 500 + 2q</m> on your calculator and see an empty screen. What window would show it for <m>0 \le q \le 300</m>?</p></statement>
+      <solution><p>On this interval the outputs run from <m>C(0) = 500</m> to <m>C(300) = 1100</m>. A window with <m>0 \le q \le 300</m> and <m>0 \le y \le 1200</m> shows the graph.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>The standard calculator window, from <m>-10</m> to <m>10</m> on both axes, hides most business graphs. Work out the output values first, then set the window.</p>
+    </warning>
+    <exercises xml:id="graphing-practice">
+      <title>Practice</title>
+      <exercise xml:id="graphing-q1">
+        <statement><p>Find the <m>y</m>-intercept of <m>f(x) = 3x^3 - 2x + 7</m>.</p></statement>
+        <answer><p><m>(0, 7)</m>.</p></answer>
+        <solution><p><m>f(0) = 7</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="graphing-q2">
+        <statement><p>Find the <m>x</m>-intercept of <m>f(x) = 12 - 3x</m>.</p></statement>
+        <answer><p><m>(4, 0)</m>.</p></answer>
+        <solution><p><m>12 - 3x = 0</m> when <m>x = 4</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="graphing-q3">
+        <statement><p>Find all intercepts of <m>f(x) = x^2 - 25</m>.</p></statement>
+        <answer><p><m>(0, -25)</m>, <m>(5, 0)</m>, and <m>(-5, 0)</m>.</p></answer>
+        <solution><p><m>f(0) = -25</m>, and <m>x^2 = 25</m> when <m>x = \pm 5</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="graphing-q4">
+        <statement><p>Is the circle <m>x^2 + y^2 = 4</m> the graph of a function of <m>x</m>?</p></statement>
+        <answer><p>No.</p></answer>
+        <solution><p>The vertical line <m>x = 0</m> meets it at <m>(0, 2)</m> and <m>(0, -2)</m>, so it fails the vertical line test.</p></solution>
+      </exercise>
+      <exercise xml:id="graphing-q5">
+        <statement><p>Is the point <m>(2, 9)</m> on the graph of <m>f(x) = x^3 + 1</m>?</p></statement>
+        <answer><p>Yes.</p></answer>
+        <solution><p><m>f(2) = 8 + 1 = 9</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="graphing-q6">
+        <statement><p>For <m>R(q) = 60q - q^2</m> on <m>0 \le q \le 60</m>, find <m>R(0)</m>, <m>R(30)</m>, and <m>R(60)</m>. What range of outputs should your window show?</p></statement>
+        <answer><p><m>0</m>, <m>900</m>, and <m>0</m>; show about <m>0 \le y \le 1000</m>.</p></answer>
+        <solution><p><m>R(30) = 1800 - 900 = 900</m>. This is the vertex, so it is the greatest output.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="piecewise">
+    <title>Piecewise Functions</title>
+    <introduction>
+      <p>Tax brackets, bulk pricing, and shipping rates all change their rule at a cutoff.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>A <term>piecewise function</term> uses different formulas on different parts of its domain.</p></li>
+        <li><p>To evaluate, first decide which condition the input meets. Then use only that formula.</p></li>
+        <li><p>On a graph, a filled dot means the endpoint is included, and an open dot means it is not.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="piecewise-example-1">
+      <statement><p>Let <md>f(x) = \begin{cases} x + 2, &amp; x \lt 1 \\ 4 - x, &amp; x \ge 1. \end{cases}</md> Find <m>f(-3)</m>, <m>f(1)</m>, and <m>f(3)</m>.</p></statement>
+      <solution><p>Since <m>-3 \lt 1</m>, use the first rule: <m>f(-3) = -1</m>. Since <m>1 \ge 1</m> and <m>3 \ge 1</m>, use the second rule: <m>f(1) = 3</m> and <m>f(3) = 1</m>. The graph shows both pieces, which meet at <m>(1, 3)</m>.</p></solution>
+    </example>
+    <figure xml:id="fig-piecewise">
+      <caption>The graph of <m>y = f(x)</m></caption>
+      <image source="piecewise" width="60%">
+        <description><p>Two line segments that meet at the point (1, 3).  To the left the line y = x + 2 rises, and to the right the line y = 4 - x falls.</p></description>
+      </image>
+    </figure>
+    <example xml:id="piecewise-example-2">
+      <statement><p>A shop charges $5 each for the first 10 items and $4 for each item after that. Write the cost <m>C(n)</m> of <m>n</m> items.</p></statement>
+      <solution><p>For <m>n \le 10</m>, the cost is <m>5n</m>. For <m>n \gt 10</m>, pay $50 for the first 10 and $4 for each of the other <m>n - 10</m>: <md>C(n) = \begin{cases} 5n, &amp; 0 \le n \le 10 \\ 50 + 4(n - 10), &amp; n \gt 10. \end{cases}</md></p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>Use exactly one formula for each input. Do not add the results of the pieces.</p>
+    </warning>
+    <exercises xml:id="piecewise-practice">
+      <title>Practice</title>
+      <exercise xml:id="piecewise-q1">
+        <statement><p>Use <m>f</m> from the first example. Find <m>f(0)</m>.</p></statement>
+        <answer><p><m>2</m>.</p></answer>
+        <solution><p><m>0 \lt 1</m>, so <m>f(0) = 0 + 2 = 2</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="piecewise-q2">
+        <statement><p>Use <m>f</m> from the first example. Solve <m>f(x) = 0</m>.</p></statement>
+        <answer><p><m>x = -2</m> and <m>x = 4</m>.</p></answer>
+        <solution><p><m>x + 2 = 0</m> gives <m>x = -2</m>, which meets <m>x \lt 1</m>. <m>4 - x = 0</m> gives <m>x = 4</m>, which meets <m>x \ge 1</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="piecewise-q3">
+        <statement><p>Use <m>C(n)</m> from the second example. Find the cost of 25 items.</p></statement>
+        <answer><p>$110.</p></answer>
+        <solution><p><m>50 + 4(15) = 110</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="piecewise-q4">
+        <statement><p>Let <m>g(x) = x^2</m> for <m>x \le 2</m> and <m>g(x) = 3x</m> for <m>x \gt 2</m>. Find <m>g(2)</m> and <m>g(3)</m>.</p></statement>
+        <answer><p><m>g(2) = 4</m> and <m>g(3) = 9</m>.</p></answer>
+        <solution><p><m>2 \le 2</m>, so use <m>x^2</m>. <m>3 \gt 2</m>, so use <m>3x</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="piecewise-q5">
+        <statement><p>For the same <m>g</m>, does the graph have a jump at <m>x = 2</m>?</p></statement>
+        <answer><p>Yes, from height <m>4</m> to height <m>6</m>.</p></answer>
+        <solution><p>Just past <m>x = 2</m> the rule <m>3x</m> gives outputs near <m>6</m>, but <m>g(2) = 4</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="piecewise-q6">
+        <statement><p>Write <m>|x - 4|</m> as a piecewise function.</p></statement>
+        <answer><p><m>x - 4</m> if <m>x \ge 4</m>, and <m>4 - x</m> if <m>x \lt 4</m>.</p></answer>
+        <solution><p>When <m>x - 4</m> is negative, its absolute value is <m>-(x - 4) = 4 - x</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="transform">
+    <title>Transformations</title>
+    <introduction>
+      <p>Knowing how a graph shifts and stretches lets you sketch a new function from one you already know.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>Outside changes move the graph <term>vertically</term>: <m>f(x) + k</m> shifts it up <m>k</m> units, and <m>f(x) - k</m> shifts it down.</p></li>
+        <li><p>Inside changes move it <term>horizontally</term>, in the direction you might not expect: <m>f(x - h)</m> shifts it right <m>h</m> units, and <m>f(x + h)</m> shifts it left.</p></li>
+        <li><p><m>a f(x)</m> multiplies every height by <m>a</m>. If <m>a</m> is negative, the graph also flips over the <m>x</m>-axis.</p></li>
+        <li><p><m>f(-x)</m> flips the graph over the <m>y</m>-axis.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="transform-example-1">
+      <statement><p>Describe how to get the graph of <m>y = (x - 3)^2 + 2</m> from the graph of <m>y = x^2</m>.</p></statement>
+      <solution><p>Replacing <m>x</m> with <m>x - 3</m> shifts the graph right 3 units. Adding <m>2</m> shifts it up 2 units. The vertex moves from <m>(0, 0)</m> to <m>(3, 2)</m>.</p></solution>
+    </example>
+    <figure xml:id="fig-shift">
+      <caption><m>y = x^2</m> (dashed) and <m>y = (x - 3)^2 + 2</m> (solid)</caption>
+      <image source="shift" width="60%">
+        <description><p>Two parabolas of the same shape.  The dashed one is y = x squared, with its vertex at (0, 0).  The solid one is y = (x - 3) squared + 2, with its vertex at (3, 2).</p></description>
+      </image>
+    </figure>
+    <example xml:id="transform-example-2">
+      <statement><p>The point <m>(4, 6)</m> is on the graph of <m>y = f(x)</m>. Which point must be on the graph of <m>y = -2f(x) + 1</m>?</p></statement>
+      <solution><p>The input stays the same, and the output becomes <m>-2(6) + 1 = -11</m>. The point is <m>(4, -11)</m>.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p><m>f(x + 3)</m> shifts the graph to the <em>left</em>, not to the right.</p>
+    </warning>
+    <exercises xml:id="transform-practice">
+      <title>Practice</title>
+      <exercise xml:id="transform-q1">
+        <statement><p>How is the graph of <m>y = \sqrt{x + 5}</m> related to the graph of <m>y = \sqrt{x}</m>?</p></statement>
+        <answer><p>Shifted left 5 units.</p></answer>
+        <solution><p>The change is inside the function: <m>x + 5 = x - (-5)</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="transform-q2">
+        <statement><p>How is the graph of <m>y = |x| - 4</m> related to the graph of <m>y = |x|</m>?</p></statement>
+        <answer><p>Shifted down 4 units.</p></answer>
+        <solution><p>The change is outside the function.</p></solution>
+      </exercise>
+      <exercise xml:id="transform-q3">
+        <statement><p>Write a formula for the graph of <m>y = x^2</m> shifted left 1 unit and down 6 units.</p></statement>
+        <answer><p><m>y = (x + 1)^2 - 6</m>.</p></answer>
+        <solution><p>Left 1 replaces <m>x</m> with <m>x + 1</m>. Down 6 subtracts <m>6</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="transform-q4">
+        <statement><p>Write a formula for the graph of <m>y = x^3</m> flipped over the <m>x</m>-axis and then shifted up 2 units.</p></statement>
+        <answer><p><m>y = -x^3 + 2</m>.</p></answer>
+        <solution><p>The flip multiplies the output by <m>-1</m>, and the shift adds <m>2</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="transform-q5">
+        <statement><p>The point <m>(2, 10)</m> is on the graph of <m>y = f(x)</m>. Which point must be on the graph of <m>y = f(x - 3)</m>?</p></statement>
+        <answer><p><m>(5, 10)</m>.</p></answer>
+        <solution><p>The graph shifts right 3 units. Check: <m>f(5 - 3) = f(2) = 10</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="transform-q6">
+        <statement><p>A company with cost <m>C(q)</m> has its fixed cost rise by $75. Write the new cost function.</p></statement>
+        <answer><p><m>C(q) + 75</m>.</p></answer>
+        <solution><p>Every output rises by <m>75</m>, so the graph shifts up 75 units.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="composition">
+    <title>Composition and Decomposition</title>
+    <introduction>
+      <p>The chain rule depends on seeing which function is inside and which is outside.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>The <term>composition</term> <m>f(g(x))</m> means: apply <m>g</m> first, then apply <m>f</m> to the result. Here <m>g</m> is the <term>inner</term> function and <m>f</m> is the <term>outer</term> function.</p></li>
+        <li><p>To compute a formula for <m>f(g(x))</m>, replace every <m>x</m> in <m>f</m> with all of <m>g(x)</m>.</p></li>
+        <li><p>To <term>decompose</term> a function, ask: <q>If I computed this by hand, what would I do <em>last</em>?</q> The last step is the outer function.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="composition-example-1">
+      <statement><p>Let <m>f(x) = x^2 + 1</m> and <m>g(x) = 3x - 2</m>. Find <m>f(g(x))</m> and <m>g(f(x))</m>.</p></statement>
+      <solution><p><m>f(g(x)) = (3x - 2)^2 + 1 = 9x^2 - 12x + 5</m>, and <m>g(f(x)) = 3(x^2 + 1) - 2 = 3x^2 + 1</m>. The order matters.</p></solution>
+    </example>
+    <example xml:id="composition-example-2">
+      <statement><p>Write <m>h(x) = \sqrt{x^2 + 4x}</m> as <m>f(g(x))</m>.</p></statement>
+      <solution><p>The last step is taking the square root, so the outer function is <m>f(x) = \sqrt{x}</m>. The inner function is <m>g(x) = x^2 + 4x</m>.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p><m>f(g(x))</m> is not <m>f(x) \cdot g(x)</m>. The first puts one function inside the other, and the second multiplies them.</p>
+    </warning>
+    <exercises xml:id="composition-practice">
+      <title>Practice</title>
+      <exercise xml:id="composition-q1">
+        <statement><p>Let <m>f(x) = 2x + 5</m> and <m>g(x) = x^2</m>. Find <m>f(g(3))</m>.</p></statement>
+        <answer><p><m>23</m>.</p></answer>
+        <solution><p><m>g(3) = 9</m> and <m>f(9) = 23</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="composition-q2">
+        <statement><p>For the same functions, find <m>g(f(3))</m>.</p></statement>
+        <answer><p><m>121</m>.</p></answer>
+        <solution><p><m>f(3) = 11</m> and <m>g(11) = 121</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="composition-q3">
+        <statement><p>Let <m>f(x) = \frac{1}{x}</m> and <m>g(x) = x - 4</m>. Find <m>f(g(x))</m> and its domain.</p></statement>
+        <answer><p><m>\frac{1}{x - 4}</m>, for all <m>x \ne 4</m>.</p></answer>
+        <solution><p>Replace <m>x</m> in <m>f</m> with <m>x - 4</m>. The denominator cannot be <m>0</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="composition-q4">
+        <statement><p>Write <m>h(x) = (5x - 1)^7</m> as <m>f(g(x))</m>.</p></statement>
+        <answer><p><m>f(x) = x^7</m>, <m>g(x) = 5x - 1</m>.</p></answer>
+        <solution><p>The last step is raising to the seventh power.</p></solution>
+      </exercise>
+      <exercise xml:id="composition-q5">
+        <statement><p>Write <m>h(x) = e^{x^2 + 1}</m> as <m>f(g(x))</m>.</p></statement>
+        <answer><p><m>f(x) = e^x</m>, <m>g(x) = x^2 + 1</m>.</p></answer>
+        <solution><p>The last step is raising <m>e</m> to a power.</p></solution>
+      </exercise>
+      <exercise xml:id="composition-q6">
+        <statement><p>Is <m>h(x) = x^2 e^x</m> a composition or a product of <m>x^2</m> and <m>e^x</m>?</p></statement>
+        <answer><p>A product.</p></answer>
+        <solution><p>The two functions are multiplied. Neither one is inside the other.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="inverse">
+    <title>Inverse Functions</title>
+    <introduction>
+      <p>The logarithm is the inverse of the exponential function, so this lesson prepares you for Chapter 6.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>The <term>inverse</term> of <m>f</m>, written <m>f^{-1}</m>, undoes <m>f</m>: if <m>f(a) = b</m>, then <m>f^{-1}(b) = a</m>.</p></li>
+        <li><p><m>f^{-1}(f(x)) = x</m> and <m>f(f^{-1}(x)) = x</m>, for inputs in the right domains.</p></li>
+        <li><p>A function has an inverse exactly when it is <term>one-to-one</term>: no horizontal line meets its graph more than once.</p></li>
+        <li><p>To find a formula: write <m>y = f(x)</m>, solve for <m>x</m>, and then swap the letters.</p></li>
+        <li><p>The graph of <m>f^{-1}</m> is the graph of <m>f</m> reflected across the line <m>y = x</m>.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="inverse-example-1">
+      <statement><p>Find the inverse of <m>f(x) = 4x - 7</m>.</p></statement>
+      <solution><p>Write <m>y = 4x - 7</m> and solve for <m>x</m>: <m>x = \frac{y + 7}{4}</m>. So <m>f^{-1}(x) = \frac{x + 7}{4}</m>. Check: <m>f(3) = 5</m> and <m>f^{-1}(5) = 3</m>.</p></solution>
+    </example>
+    <example xml:id="inverse-example-2">
+      <statement><p><m>C(q)</m> is the cost, in dollars, of making <m>q</m> items. What does <m>C^{-1}(900) = 120</m> mean?</p></statement>
+      <solution><p>The inverse takes a cost and returns a quantity. For $900, the company can make 120 items. In other words, <m>C(120) = 900</m>.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p><m>f^{-1}(x)</m> does not mean <m>\frac{1}{f(x)}</m>. The <m>-1</m> is not an exponent here.</p>
+    </warning>
+    <exercises xml:id="inverse-practice">
+      <title>Practice</title>
+      <exercise xml:id="inverse-q1">
+        <statement><p>If <m>f(2) = 9</m>, find <m>f^{-1}(9)</m>.</p></statement>
+        <answer><p><m>2</m>.</p></answer>
+        <solution><p>The inverse swaps inputs and outputs.</p></solution>
+      </exercise>
+      <exercise xml:id="inverse-q2">
+        <statement><p>Find the inverse of <m>f(x) = 5x + 3</m>.</p></statement>
+        <answer><p><m>f^{-1}(x) = \frac{x - 3}{5}</m>.</p></answer>
+        <solution><p><m>y = 5x + 3</m> gives <m>x = \frac{y - 3}{5}</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="inverse-q3">
+        <statement><p>Find the inverse of <m>f(x) = x^3 - 1</m>.</p></statement>
+        <answer><p><m>f^{-1}(x) = \sqrt[3]{x + 1}</m>.</p></answer>
+        <solution><p><m>y + 1 = x^3</m>, so <m>x = \sqrt[3]{y + 1}</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="inverse-q4">
+        <statement><p>Does <m>f(x) = x^2</m> have an inverse on all real numbers?</p></statement>
+        <answer><p>No.</p></answer>
+        <solution><p>It is not one-to-one: <m>f(3) = f(-3) = 9</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="inverse-q5">
+        <statement><p>Find the inverse of <m>f(x) = \frac{x}{2} - 6</m>.</p></statement>
+        <answer><p><m>f^{-1}(x) = 2x + 12</m>.</p></answer>
+        <solution><p><m>y + 6 = \frac{x}{2}</m>, so <m>x = 2(y + 6) = 2y + 12</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="inverse-q6">
+        <statement><p>A demand function is <m>q = 200 - 4p</m>. Solve for the price <m>p</m> in terms of the quantity <m>q</m>.</p></statement>
+        <answer><p><m>p = 50 - \frac{q}{4}</m>.</p></answer>
+        <solution><p><m>4p = 200 - q</m>, so <m>p = 50 - \frac{q}{4}</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="modeling">
+    <title>Modeling</title>
+    <introduction>
+      <p>You will build cost, revenue, and profit functions all semester.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>A <term>model</term> is a function that describes a real situation.</p></li>
+        <li><p><term>Cost</term> = fixed cost + variable cost. With a constant cost per item, <m>C(q) = F + vq</m>.</p></li>
+        <li><p><term>Revenue</term> = price <m>\times</m> quantity: <m>R(q) = p \cdot q</m>. If the price depends on quantity, then <m>R(q) = q \, p(q)</m>.</p></li>
+        <li><p><term>Profit</term> = revenue <m>-</m> cost: <m>\pi(q) = R(q) - C(q)</m>. Here <m>\pi</m> is the name of a function, not the number <m>3.14\ldots</m>.</p></li>
+        <li><p>Start every problem by naming the variables with their units.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="modeling-example-1">
+      <statement><p>A food truck pays $150 a day in fixed costs and $3 in ingredients per meal. It sells meals for $9. Find the profit function.</p></statement>
+      <solution><p>Let <m>q</m> be the number of meals sold in a day. Then <m>C(q) = 150 + 3q</m> and <m>R(q) = 9q</m>, so <md>\pi(q) = 9q - (150 + 3q) = 6q - 150.</md></p></solution>
+    </example>
+    <example xml:id="modeling-example-2">
+      <statement><p>A shop sells 100 shirts a week at $20 each. For each $1 increase in price, it sells 4 fewer shirts. Write revenue as a function of price.</p></statement>
+      <solution><p>If <m>p</m> is the price, the increase is <m>p - 20</m> dollars, so the quantity is <m>q = 100 - 4(p - 20) = 180 - 4p</m>. Revenue is <md>R(p) = p(180 - 4p) = 180p - 4p^2.</md></p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>Put parentheses around the cost when you subtract it: <m>\pi = R - (F + vq) = R - F - vq</m>.</p>
+    </warning>
+    <exercises xml:id="modeling-practice">
+      <title>Practice</title>
+      <exercise xml:id="modeling-q1">
+        <statement><p>A company has fixed costs of $2000 and variable costs of $12 per unit. Write <m>C(q)</m>.</p></statement>
+        <answer><p><m>C(q) = 2000 + 12q</m>.</p></answer>
+        <solution><p>Add the fixed cost to $12 times the number of units.</p></solution>
+      </exercise>
+      <exercise xml:id="modeling-q2">
+        <statement><p>That company sells each unit for $20. Write the profit function.</p></statement>
+        <answer><p><m>\pi(q) = 8q - 2000</m>.</p></answer>
+        <solution><p><m>20q - (2000 + 12q) = 8q - 2000</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="modeling-q3">
+        <statement><p>How many units must that company sell to break even?</p></statement>
+        <answer><p>250.</p></answer>
+        <solution><p><m>8q - 2000 = 0</m> when <m>q = 250</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="modeling-q4">
+        <statement><p>If the price is <m>p(q) = 50 - 0.1q</m>, write <m>R(q)</m> and find <m>R(100)</m>.</p></statement>
+        <answer><p><m>R(q) = 50q - 0.1q^2</m>; <m>R(100) = 4000</m>.</p></answer>
+        <solution><p><m>R(q) = q(50 - 0.1q)</m>, and <m>5000 - 0.1(10000) = 4000</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="modeling-q5">
+        <statement><p>A rectangular garden uses 60 feet of fence for all four sides. Write its area as a function of its width <m>w</m>.</p></statement>
+        <answer><p><m>A(w) = w(30 - w)</m>.</p></answer>
+        <solution><p>The width and length add to half of the fence, <m>30</m> feet, so the length is <m>30 - w</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="modeling-q6">
+        <statement><p>A phone plan costs $25 a month plus $10 for each gigabyte of data. Write the monthly cost for <m>g</m> gigabytes, and find the data used if the bill is $65.</p></statement>
+        <answer><p><m>B(g) = 25 + 10g</m>; 4 gigabytes.</p></answer>
+        <solution><p><m>25 + 10g = 65</m>, so <m>10g = 40</m> and <m>g = 4</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="aroc">
+    <title>Average Rate of Change</title>
+    <introduction>
+      <p>MA 122 begins here. The derivative is what average rates of change approach as the interval shrinks.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>The <term>average rate of change</term> of <m>f</m> on <m>[a, b]</m> is <md>AV_{[a,b]} = \frac{f(b) - f(a)}{b - a}.</md></p></li>
+        <li><p>It is the slope of the line through <m>(a, f(a))</m> and <m>(b, f(b))</m>, called the <term>secant line</term>.</p></li>
+        <li><p>Its units are output units per input unit, such as dollars per item.</p></li>
+        <li><p>On <m>[a, a + h]</m> it becomes <m>\dfrac{f(a + h) - f(a)}{h}</m>, which is called a <term>difference quotient</term>.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="aroc-example-1">
+      <statement><p>Find the average rate of change of <m>f(x) = x^2</m> on <m>[1, 4]</m>.</p></statement>
+      <solution><p><md>AV_{[1,4]} = \frac{f(4) - f(1)}{4 - 1} = \frac{16 - 1}{3} = 5.</md> The graph shows the secant line, which has slope <m>5</m>.</p></solution>
+    </example>
+    <figure xml:id="fig-secant">
+      <caption><m>y = x^2</m> and its secant line on <m>[1, 4]</m></caption>
+      <image source="secant" width="60%">
+        <description><p>The parabola y = x squared with the points (1, 1) and (4, 16) marked, and the straight secant line drawn through them.</p></description>
+      </image>
+    </figure>
+    <example xml:id="aroc-example-2">
+      <statement><p>Simplify the difference quotient of <m>f(x) = x^2</m> on <m>[3, 3 + h]</m>.</p></statement>
+      <solution><p><md>\frac{(3 + h)^2 - 3^2}{h} = \frac{9 + 6h + h^2 - 9}{h} = \frac{h(6 + h)}{h} = 6 + h, \quad h \ne 0.</md></p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>Average rate of change is not the average of the outputs. Do not compute <m>\frac{f(a) + f(b)}{2}</m>.</p>
+    </warning>
+    <exercises xml:id="aroc-practice">
+      <title>Practice</title>
+      <exercise xml:id="aroc-q1">
+        <statement><p>Find the average rate of change of <m>f(x) = 3x + 8</m> on <m>[2, 10]</m>.</p></statement>
+        <answer><p><m>3</m>.</p></answer>
+        <solution><p><m>\frac{38 - 14}{8} = 3</m>. For a line, it is always the slope.</p></solution>
+      </exercise>
+      <exercise xml:id="aroc-q2">
+        <statement><p>Find the average rate of change of <m>f(x) = x^3</m> on <m>[0, 2]</m>.</p></statement>
+        <answer><p><m>4</m>.</p></answer>
+        <solution><p><m>\frac{8 - 0}{2} = 4</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="aroc-q3">
+        <statement><p>A ball’s height is <m>s(t) = 64t - 16t^2</m> feet after <m>t</m> seconds. Find its average velocity on <m>[1, 3]</m>.</p></statement>
+        <answer><p>0 feet per second.</p></answer>
+        <solution><p><m>s(1) = 48</m> and <m>s(3) = 192 - 144 = 48</m>, so <m>\frac{48 - 48}{2} = 0</m>. It is at the same height at both times.</p></solution>
+      </exercise>
+      <exercise xml:id="aroc-q4">
+        <statement><p>Cost is <m>C(q) = 100 + 6q + 0.04q^2</m> dollars. Find the average rate of change of cost on <m>[20, 30]</m>, with units.</p></statement>
+        <answer><p>$8 per item.</p></answer>
+        <solution><p><m>C(20) = 236</m> and <m>C(30) = 316</m>, so <m>\frac{316 - 236}{10} = 8</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="aroc-q5">
+        <statement><p>A town had 12,000 people in 2015 and 15,500 in 2022. Find the average rate of change of its population.</p></statement>
+        <answer><p>500 people per year.</p></answer>
+        <solution><p><m>\frac{15500 - 12000}{7} = \frac{3500}{7} = 500</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="aroc-q6">
+        <statement><p>Simplify the difference quotient of <m>f(x) = 5x^2</m> on <m>[1, 1 + h]</m>.</p></statement>
+        <answer><p><m>10 + 5h</m>.</p></answer>
+        <solution><p><m>\frac{5(1 + h)^2 - 5}{h} = \frac{10h + 5h^2}{h} = 10 + 5h</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+</chapter>

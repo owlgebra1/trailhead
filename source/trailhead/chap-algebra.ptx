@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="chap-algebra">
+  <title>Algebra</title>
+
+  <section xml:id="fractions">
+    <title>Fractions</title>
+    <introduction>
+      <p>You need this for the quotient rule and for simplifying almost any derivative.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p><term>Multiply</term> straight across: <m>\frac{a}{b} \cdot \frac{c}{d} = \frac{ac}{bd}</m>.</p></li>
+        <li><p><term>Divide</term> by flipping the second fraction and multiplying: <m>\frac{a}{b} \div \frac{c}{d} = \frac{a}{b} \cdot \frac{d}{c}</m>.</p></li>
+        <li><p><term>Add or subtract</term> with a common denominator: <m>\frac{a}{b} + \frac{c}{d} = \frac{ad + bc}{bd}</m>.</p></li>
+        <li><p><term>Reduce</term> by canceling a common <em>factor</em> of the whole numerator and the whole denominator: <m>\frac{ac}{bc} = \frac{a}{b}</m>, when <m>c \ne 0</m>.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="fractions-example-1">
+      <statement><p>Compute <m>\frac{5}{6} - \frac{3}{4}</m>.</p></statement>
+      <solution><p>A common denominator is <m>12</m>: <md>\frac{5}{6} - \frac{3}{4} = \frac{10}{12} - \frac{9}{12} = \frac{1}{12}.</md></p></solution>
+    </example>
+    <example xml:id="fractions-example-2">
+      <statement><p>Simplify <m>\dfrac{\;\frac{2}{x}\;}{\;\frac{5}{x^2}\;}</m>.</p></statement>
+      <solution><p>Dividing by <m>\frac{5}{x^2}</m> is the same as multiplying by <m>\frac{x^2}{5}</m>: <md>\frac{2}{x} \cdot \frac{x^2}{5} = \frac{2x^2}{5x} = \frac{2x}{5}, \quad x \ne 0.</md></p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>You can cancel factors, but not terms. In <m>\frac{x + 3}{3}</m> the <m>3</m>s do not cancel, because <m>3</m> is only added in the numerator.</p>
+    </warning>
+    <exercises xml:id="fractions-practice">
+      <title>Practice</title>
+      <exercise xml:id="fractions-q1">
+        <statement><p>Compute <m>\frac{2}{3} + \frac{1}{5}</m>.</p></statement>
+        <answer><p><m>\frac{13}{15}</m>.</p></answer>
+        <solution><p><m>\frac{10}{15} + \frac{3}{15} = \frac{13}{15}</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="fractions-q2">
+        <statement><p>Compute <m>\frac{3}{8} \cdot \frac{4}{9}</m> and reduce.</p></statement>
+        <answer><p><m>\frac{1}{6}</m>.</p></answer>
+        <solution><p><m>\frac{12}{72} = \frac{1}{6}</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="fractions-q3">
+        <statement><p>Compute <m>\frac{7}{10} \div \frac{14}{5}</m>.</p></statement>
+        <answer><p><m>\frac{1}{4}</m>.</p></answer>
+        <solution><p><m>\frac{7}{10} \cdot \frac{5}{14} = \frac{35}{140} = \frac{1}{4}</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="fractions-q4">
+        <statement><p>Write <m>\frac{3}{x} + 2</m> as a single fraction.</p></statement>
+        <answer><p><m>\frac{3 + 2x}{x}</m>.</p></answer>
+        <solution><p><m>\frac{3}{x} + \frac{2x}{x} = \frac{3 + 2x}{x}</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="fractions-q5">
+        <statement><p>Simplify <m>\frac{6x + 9}{3}</m>.</p></statement>
+        <answer><p><m>2x + 3</m>.</p></answer>
+        <solution><p>Factor first: <m>\frac{3(2x + 3)}{3} = 2x + 3</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="fractions-q6">
+        <statement><p>A cost function is <m>C(q) = 200 + 5q</m>. Write the average cost <m>\frac{C(q)}{q}</m> as a sum of two terms.</p></statement>
+        <answer><p><m>\frac{200}{q} + 5</m>.</p></answer>
+        <solution><p>Split the fraction: <m>\frac{200 + 5q}{q} = \frac{200}{q} + \frac{5q}{q} = \frac{200}{q} + 5</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="lines">
+    <title>Lines in the Plane</title>
+    <introduction>
+      <p>A derivative is the slope of a tangent line, so slopes and equations of lines are the starting point for calculus.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>The <term>slope</term> of the line through <m>(x_1, y_1)</m> and <m>(x_2, y_2)</m> is <md>m = \frac{y_2 - y_1}{x_2 - x_1}.</md></p></li>
+        <li><p><term>Slope-intercept form:</term> <m>y = mx + b</m>, where <m>b</m> is the <m>y</m>-intercept.</p></li>
+        <li><p><term>Point-slope form:</term> <m>y - y_1 = m(x - x_1)</m>. This is the form you will use for tangent lines.</p></li>
+        <li><p>A horizontal line has slope <m>0</m>. A vertical line has no slope. Parallel lines have equal slopes.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="lines-example-1">
+      <statement><p>Find an equation of the line through <m>(2, 5)</m> and <m>(6, 13)</m>.</p></statement>
+      <solution><p>The slope is <m>m = \frac{13 - 5}{6 - 2} = 2</m>. Using the point <m>(2, 5)</m>, <md>y - 5 = 2(x - 2), \quad \text{so} \quad y = 2x + 1.</md></p></solution>
+    </example>
+    <example xml:id="lines-example-2">
+      <statement><p>It costs $400 to make 20 mugs and $550 to make 50 mugs. If cost is linear, find <m>C(q)</m> and interpret the slope and intercept.</p></statement>
+      <solution><p>The slope is <m>\frac{550 - 400}{50 - 20} = 5</m>. Then <m>C(q) - 400 = 5(q - 20)</m>, so <m>C(q) = 5q + 300</m>. Each mug adds $5 to the cost, and the fixed cost is $300.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>Subtract the coordinates in the same order in the numerator and the denominator.</p>
+    </warning>
+    <exercises xml:id="lines-practice">
+      <title>Practice</title>
+      <exercise xml:id="lines-q1">
+        <statement><p>Find the slope of the line through <m>(1, 7)</m> and <m>(4, 1)</m>.</p></statement>
+        <answer><p><m>-2</m>.</p></answer>
+        <solution><p><m>\frac{1 - 7}{4 - 1} = \frac{-6}{3} = -2</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="lines-q2">
+        <statement><p>Find an equation of the line with slope <m>3</m> through <m>(-1, 4)</m>.</p></statement>
+        <answer><p><m>y = 3x + 7</m>.</p></answer>
+        <solution><p><m>y - 4 = 3(x + 1)</m>, so <m>y = 3x + 7</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="lines-q3">
+        <statement><p>Find the slope and <m>y</m>-intercept of <m>2x + 5y = 20</m>.</p></statement>
+        <answer><p>Slope <m>-\frac{2}{5}</m>, intercept <m>4</m>.</p></answer>
+        <solution><p>Solve for <m>y</m>: <m>5y = -2x + 20</m>, so <m>y = -\frac{2}{5}x + 4</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="lines-q4">
+        <statement><p>Find an equation of the horizontal line through <m>(3, -8)</m>.</p></statement>
+        <answer><p><m>y = -8</m>.</p></answer>
+        <solution><p>A horizontal line has the same <m>y</m>-value at every point.</p></solution>
+      </exercise>
+      <exercise xml:id="lines-q5">
+        <statement><p>A bakery has fixed costs of $240 and spends $8 per box. Write its cost function and find the cost of 35 boxes.</p></statement>
+        <answer><p><m>C(q) = 240 + 8q</m>; $520.</p></answer>
+        <solution><p><m>C(35) = 240 + 8(35) = 240 + 280 = 520</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="lines-q6">
+        <statement><p>Find an equation of the line through <m>(2, 9)</m> that is parallel to <m>y = -4x + 1</m>.</p></statement>
+        <answer><p><m>y = -4x + 17</m>.</p></answer>
+        <solution><p>The slope is <m>-4</m>: <m>y - 9 = -4(x - 2)</m>, so <m>y = -4x + 17</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="systems">
+    <title>Systems of Equations</title>
+    <introduction>
+      <p>Break-even points and market equilibrium are both found by solving a system.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>A <term>solution</term> of a system makes every equation true at once. On a graph, it is where the curves meet.</p></li>
+        <li><p><term>Substitution:</term> solve one equation for a variable, then substitute into the other equation.</p></li>
+        <li><p><term>Elimination:</term> add or subtract multiples of the equations to remove one variable.</p></li>
+        <li><p>If both equations are solved for <m>y</m>, set the two expressions equal to each other.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="systems-example-1">
+      <statement><p>Solve <m>y = 2x - 1</m> and <m>3x + y = 14</m>.</p></statement>
+      <solution><p>Substitute <m>2x - 1</m> for <m>y</m>: <m>3x + (2x - 1) = 14</m>, so <m>5x = 15</m> and <m>x = 3</m>. Then <m>y = 2(3) - 1 = 5</m>. The solution is <m>(3, 5)</m>.</p></solution>
+    </example>
+    <example xml:id="systems-example-2">
+      <statement><p>A company has cost <m>C(q) = 150 + 5q</m> and revenue <m>R(q) = 11q</m>. Find the break-even quantity.</p></statement>
+      <solution><p>Set revenue equal to cost: <m>11q = 150 + 5q</m>, so <m>6q = 150</m> and <m>q = 25</m>. The company breaks even at 25 units, where <m>R(25) = 275</m> and <m>C(25) = 275</m>.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>After you find one variable, go back and find the other one. Then check both values in <em>both</em> original equations.</p>
+    </warning>
+    <exercises xml:id="systems-practice">
+      <title>Practice</title>
+      <exercise xml:id="systems-q1">
+        <statement><p>Solve <m>x + y = 10</m> and <m>x - y = 4</m>.</p></statement>
+        <answer><p><m>x = 7</m>, <m>y = 3</m>.</p></answer>
+        <solution><p>Add the equations: <m>2x = 14</m>, so <m>x = 7</m> and <m>y = 3</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="systems-q2">
+        <statement><p>Solve <m>y = 3x</m> and <m>2x + y = 20</m>.</p></statement>
+        <answer><p><m>x = 4</m>, <m>y = 12</m>.</p></answer>
+        <solution><p><m>2x + 3x = 20</m>, so <m>x = 4</m> and <m>y = 12</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="systems-q3">
+        <statement><p>Solve <m>2x + 3y = 12</m> and <m>4x - 3y = 6</m>.</p></statement>
+        <answer><p><m>x = 3</m>, <m>y = 2</m>.</p></answer>
+        <solution><p>Add the equations: <m>6x = 18</m>, so <m>x = 3</m>. Then <m>6 + 3y = 12</m>, so <m>y = 2</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="systems-q4">
+        <statement><p>Find the break-even quantity if <m>C(q) = 240 + 8q</m> and <m>R(q) = 20q</m>.</p></statement>
+        <answer><p><m>q = 20</m>.</p></answer>
+        <solution><p><m>20q = 240 + 8q</m>, so <m>12q = 240</m> and <m>q = 20</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="systems-q5">
+        <statement><p>Demand is <m>p = 80 - 0.5q</m> and supply is <m>p = 20 + 0.25q</m>. Find the equilibrium quantity and price.</p></statement>
+        <answer><p><m>q = 80</m>, <m>p = 40</m>.</p></answer>
+        <solution><p><m>80 - 0.5q = 20 + 0.25q</m>, so <m>60 = 0.75q</m> and <m>q = 80</m>. Then <m>p = 80 - 40 = 40</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="systems-q6">
+        <statement><p>Tickets cost $6 for adults and $4 for children. A group buys 15 tickets for $78. How many of each did it buy?</p></statement>
+        <answer><p>9 adult and 6 child tickets.</p></answer>
+        <solution><p><m>a + c = 15</m> and <m>6a + 4c = 78</m>. Substitute <m>c = 15 - a</m>: <m>6a + 60 - 4a = 78</m>, so <m>a = 9</m> and <m>c = 6</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+</chapter>

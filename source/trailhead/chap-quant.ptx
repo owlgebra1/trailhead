@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="chap-quant">
+  <title>Quantitative Reasoning</title>
+
+  <section xml:id="percent">
+    <title>Percentages and Proportions</title>
+    <introduction>
+      <p>You need this for growth rates, markups, discounts, and interest.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p><term>Percent</term> means <q>per hundred</q>: <m>p\% = \frac{p}{100}</m>. So <m>7\% = 0.07</m> and <m>125\% = 1.25</m>.</p></li>
+        <li><p>To find <m>p\%</m> <term>of</term> a quantity, multiply: <m>\frac{p}{100} \times \text{quantity}</m>.</p></li>
+        <li><p><term>Percent change</term> compares the change to the <em>starting</em> value: <md>\frac{\text{new} - \text{old}}{\text{old}} \times 100\%.</md></p></li>
+        <li><p>To increase a quantity by <m>p\%</m>, multiply it by <m>1 + \frac{p}{100}</m>. To decrease it, multiply by <m>1 - \frac{p}{100}</m>.</p></li>
+        <li><p>A <term>proportion</term> says two ratios are equal. If <m>\frac{a}{b} = \frac{c}{d}</m>, then <m>ad = bc</m>.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="percent-example-1">
+      <statement><p>A jacket costs $80 and is marked down 15%. Find the sale price.</p></statement>
+      <solution><p>A 15% decrease means we multiply by <m>1 - 0.15 = 0.85</m>. The sale price is <m>80(0.85) = 68</m>, or $68.</p></solution>
+    </example>
+    <example xml:id="percent-example-2">
+      <statement><p>Monthly sales rose from 250 units to 290 units. Find the percent change.</p></statement>
+      <solution><p>The change is <m>290 - 250 = 40</m> units. Compare it to the starting value: <m>\frac{40}{250} = 0.16</m>, so sales rose 16%.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>A 20% increase followed by a 20% decrease does not return you to the start. For example, <m>100(1.20)(0.80) = 96</m>.</p>
+    </warning>
+    <exercises xml:id="percent-practice">
+      <title>Practice</title>
+      <exercise xml:id="percent-q1">
+        <statement><p>Find 35% of 240.</p></statement>
+        <answer><p><m>84</m>.</p></answer>
+        <solution><p><m>0.35 \times 240 = 84</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="percent-q2">
+        <statement><p>A price rises from $40 to $46. Find the percent change.</p></statement>
+        <answer><p>A 15% increase.</p></answer>
+        <solution><p><m>\frac{46-40}{40} = \frac{6}{40} = 0.15</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="percent-q3">
+        <statement><p>A $1200 laptop is discounted 25%. Find the sale price.</p></statement>
+        <answer><p>$900.</p></answer>
+        <solution><p><m>1200(1 - 0.25) = 1200(0.75) = 900</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="percent-q4">
+        <statement><p>After an 8% tax, a meal costs $27. What was the price before tax?</p></statement>
+        <answer><p>$25.</p></answer>
+        <solution><p>If <m>x</m> is the price before tax, then <m>1.08x = 27</m>, so <m>x = \frac{27}{1.08} = 25</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="percent-q5">
+        <statement><p>Solve the proportion <m>\frac{x}{12} = \frac{5}{8}</m>.</p></statement>
+        <answer><p><m>x = 7.5</m>.</p></answer>
+        <solution><p>Cross-multiply: <m>8x = 60</m>, so <m>x = 7.5</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="percent-q6">
+        <statement><p>A town of 50,000 people grows 2% per year. What is its population after two years?</p></statement>
+        <answer><p>52,020.</p></answer>
+        <solution><p>Multiply by <m>1.02</m> twice: <m>50000(1.02)^2 = 52020</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="units">
+    <title>Rates and Unit Conversion</title>
+    <introduction>
+      <p>Marginal cost, marginal revenue, and every derivative in this course are rates with units.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>A <term>rate</term> compares two quantities with different units, such as dollars per item or miles per hour. <q>Per</q> means divide.</p></li>
+        <li><p>A <term>unit rate</term> has a denominator of 1. For example, $36 for 12 boxes is $3 per box.</p></li>
+        <li><p>To <term>convert units</term>, multiply by a fraction that equals 1, such as <m>\frac{60 \text{ min}}{1 \text{ hr}}</m>. Arrange it so the unwanted unit cancels.</p></li>
+        <li><p>Multiplying a rate by an amount gives a total: <m>\frac{\text{dollars}}{\text{item}} \times \text{items} = \text{dollars}</m>.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="units-example-1">
+      <statement><p>A machine fills 540 bottles in 45 minutes. How many bottles does it fill per hour?</p></statement>
+      <solution><p>The unit rate is <m>\frac{540}{45} = 12</m> bottles per minute. Then <md>\frac{12 \text{ bottles}}{1 \text{ min}} \cdot \frac{60 \text{ min}}{1 \text{ hr}} = 720 \text{ bottles per hour}.</md></p></solution>
+    </example>
+    <example xml:id="units-example-2">
+      <statement><p>Convert 66 feet per second to miles per hour. One mile is 5280 feet.</p></statement>
+      <solution><p>Cancel feet, then cancel seconds: <md>\frac{66 \text{ ft}}{1 \text{ sec}} \cdot \frac{1 \text{ mi}}{5280 \text{ ft}} \cdot \frac{3600 \text{ sec}}{1 \text{ hr}} = 45 \text{ mi/hr}.</md></p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>Write the units at every step. If the units you want are not left at the end, a fraction is upside down.</p>
+    </warning>
+    <exercises xml:id="units-practice">
+      <title>Practice</title>
+      <exercise xml:id="units-q1">
+        <statement><p>A 16-ounce coffee costs $4. What is the cost per ounce?</p></statement>
+        <answer><p>$0.25 per ounce.</p></answer>
+        <solution><p><m>\frac{4}{16} = 0.25</m> dollars per ounce.</p></solution>
+      </exercise>
+      <exercise xml:id="units-q2">
+        <statement><p>A car travels 210 miles in 3.5 hours. Find its average speed.</p></statement>
+        <answer><p>60 miles per hour.</p></answer>
+        <solution><p><m>\frac{210}{3.5} = 60</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="units-q3">
+        <statement><p>Convert 2.5 hours to seconds.</p></statement>
+        <answer><p>9000 seconds.</p></answer>
+        <solution><p><m>2.5 \cdot 60 \cdot 60 = 9000</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="units-q4">
+        <statement><p>A worker earns $18 per hour and works 35 hours a week. How much does the worker earn in 4 weeks?</p></statement>
+        <answer><p>$2520.</p></answer>
+        <solution><p><m>18 \cdot 35 \cdot 4 = 2520</m>. The units are <m>\frac{\$}{\text{hr}} \cdot \frac{\text{hr}}{\text{wk}} \cdot \text{wk} = \$</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="units-q5">
+        <statement><p>A printer uses 3 cents of ink per page. What does the ink for 1,250 pages cost, in dollars?</p></statement>
+        <answer><p>$37.50.</p></answer>
+        <solution><p><m>1250 \cdot 3 = 3750</m> cents, and <m>\frac{3750}{100} = 37.50</m> dollars.</p></solution>
+      </exercise>
+      <exercise xml:id="units-q6">
+        <statement><p>If <m>C(q)</m> is the cost in dollars of making <m>q</m> items, what are the units of <m>\frac{C(50) - C(40)}{50 - 40}</m>?</p></statement>
+        <answer><p>Dollars per item.</p></answer>
+        <solution><p>The numerator is in dollars and the denominator is in items, so the quotient is in dollars per item.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="graphs">
+    <title>Reading Tables and Graphs</title>
+    <introduction>
+      <p>Many MA 122 problems give you a graph or a table instead of a formula.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>On a graph of <m>y = f(x)</m>, the input <m>x</m> is on the horizontal axis and the output <m>f(x)</m> is on the vertical axis. The point <m>(a, b)</m> means <m>f(a) = b</m>.</p></li>
+        <li><p>A graph is <term>increasing</term> where it rises from left to right and <term>decreasing</term> where it falls.</p></li>
+        <li><p>A <term>maximum</term> is the greatest output, and a <term>minimum</term> is the least output.</p></li>
+        <li><p>An <term><m>x</m>-intercept</term> is where the graph crosses the horizontal axis (the output is <m>0</m>). The <term><m>y</m>-intercept</term> is where the input is <m>0</m>.</p></li>
+      </ul></p>
+    </assemblage>
+    <figure xml:id="fig-profit">
+      <caption>Profit <m>P</m> from selling <m>q</m> items</caption>
+      <image source="profit" width="72%">
+        <description><p>A parabola that opens downward.  It starts at (0, -1200), crosses the horizontal axis at q = 20, reaches its highest point at (40, 400), and crosses the axis again at q = 60.</p></description>
+      </image>
+    </figure>
+    <example xml:id="graphs-example-1">
+      <statement><p>The graph shows a company’s profit <m>P</m>, in dollars, when it sells <m>q</m> items. Estimate the profit from 30 items, and find the break-even quantities.</p></statement>
+      <solution><p>At <m>q = 30</m> the height is about <m>300</m>, so the profit is about $300. The graph crosses the horizontal axis at <m>q = 20</m> and <m>q = 60</m>, so the company breaks even at 20 items and at 60 items.</p></solution>
+    </example>
+    <example xml:id="graphs-example-2">
+      <statement><p>Use the same graph. For which quantities is profit increasing? What is the greatest profit?</p></statement>
+      <solution><p>The graph rises until <m>q = 40</m>, so profit is increasing for <m>0 \lt q \lt 40</m>. The highest point is <m>(40, 400)</m>, so the greatest profit is $400, from selling 40 items.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>Check the scale on both axes before you read a value. The two axes often use different scales, and one box is not always one unit.</p>
+    </warning>
+    <exercises xml:id="graphs-practice">
+      <title>Practice</title>
+      <exercise xml:id="graphs-q1">
+        <statement><p>Use the profit graph above. What does the company lose if it sells nothing?</p></statement>
+        <answer><p>About $1200.</p></answer>
+        <solution><p>The graph meets the vertical axis at <m>(0, -1200)</m>, so <m>P(0) = -1200</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="graphs-q2">
+        <statement><p>Use the profit graph above. For which quantities does the company make a profit?</p></statement>
+        <answer><p><m>20 \lt q \lt 60</m>.</p></answer>
+        <solution><p>Profit is positive where the graph is above the horizontal axis.</p></solution>
+      </exercise>
+      <exercise xml:id="graphs-q3">
+        <statement><p>Use the profit graph above. Which gives more profit, 30 items or 50 items?</p></statement>
+        <answer><p>They give the same profit.</p></answer>
+        <solution><p>Both points have height <m>300</m>: <m>P(30) = P(50) = 300</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="graphs-q4">
+        <statement><p>A table lists <m>f(0) = 5</m>, <m>f(1) = 8</m>, <m>f(2) = 6</m>, and <m>f(3) = 1</m>. Between which listed inputs does <m>f</m> go up?</p></statement>
+        <answer><p>From <m>x = 0</m> to <m>x = 1</m>.</p></answer>
+        <solution><p>The output goes from <m>5</m> to <m>8</m>, then falls to <m>6</m> and to <m>1</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="graphs-q5">
+        <statement><p>Use the same table. For which listed input is the output greatest?</p></statement>
+        <answer><p><m>x = 1</m>.</p></answer>
+        <solution><p>The outputs are <m>5, 8, 6, 1</m>. The greatest is <m>8</m>, at <m>x = 1</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="graphs-q6">
+        <statement><p>The point <m>(4, 150)</m> is on the graph of <m>y = R(q)</m>, where <m>R</m> is revenue in dollars from <m>q</m> items. Say what this means in words.</p></statement>
+        <answer><p>Selling 4 items brings in $150 of revenue.</p></answer>
+        <solution><p>The input is <m>q = 4</m> and the output is <m>R(4) = 150</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="counting">
+    <title>Counting and Probability</title>
+    <introduction>
+      <p>You will not need this for calculus itself, but it supports reasoning about data and risk.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p><term>Multiplication principle:</term> if one choice can be made in <m>m</m> ways and then another in <m>n</m> ways, both can be made in <m>m \cdot n</m> ways.</p></li>
+        <li><p>The number of ways to arrange <m>n</m> different objects in a row is <m>n! = n(n-1)(n-2) \cdots 1</m>.</p></li>
+        <li><p>When all outcomes are equally likely, the <term>probability</term> of an event is <md>\frac{\text{number of outcomes in the event}}{\text{total number of outcomes}}.</md></p></li>
+        <li><p>A probability is always between <m>0</m> and <m>1</m>. The probability that an event does <em>not</em> happen is <m>1</m> minus the probability that it does.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="counting-example-1">
+      <statement><p>A shop sells shirts in 4 colors and 5 sizes. How many different shirts are there?</p></statement>
+      <solution><p>There are 4 choices of color and then 5 choices of size, so there are <m>4 \cdot 5 = 20</m> different shirts.</p></solution>
+    </example>
+    <example xml:id="counting-example-2">
+      <statement><p>A box holds 3 defective and 17 good parts. You pick one at random. What is the probability that it is good?</p></statement>
+      <solution><p>There are <m>20</m> parts in all and <m>17</m> are good, so the probability is <m>\frac{17}{20} = 0.85</m>. We could also compute <m>1 - \frac{3}{20}</m>.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>Divide by the <em>total</em> number of outcomes, not by the number of the other kind. In the last example the denominator is <m>20</m>, not <m>3</m>.</p>
+    </warning>
+    <exercises xml:id="counting-practice">
+      <title>Practice</title>
+      <exercise xml:id="counting-q1">
+        <statement><p>A menu has 3 appetizers, 6 entrees, and 2 desserts. How many three-course meals are possible?</p></statement>
+        <answer><p>36.</p></answer>
+        <solution><p><m>3 \cdot 6 \cdot 2 = 36</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="counting-q2">
+        <statement><p>In how many orders can 5 people stand in line?</p></statement>
+        <answer><p>120.</p></answer>
+        <solution><p><m>5! = 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 120</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="counting-q3">
+        <statement><p>You roll a fair six-sided die. What is the probability of rolling at least 5?</p></statement>
+        <answer><p><m>\frac{1}{3}</m>.</p></answer>
+        <solution><p>The outcomes 5 and 6 work, so the probability is <m>\frac{2}{6} = \frac{1}{3}</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="counting-q4">
+        <statement><p>A forecast gives a 0.3 probability of rain. What is the probability that it does not rain?</p></statement>
+        <answer><p><m>0.7</m>.</p></answer>
+        <solution><p><m>1 - 0.3 = 0.7</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="counting-q5">
+        <statement><p>How many 4-digit codes can be made if each digit is 0 through 9 and digits may repeat?</p></statement>
+        <answer><p>10,000.</p></answer>
+        <solution><p><m>10 \cdot 10 \cdot 10 \cdot 10 = 10^4</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="counting-q6">
+        <statement><p>In a survey, 45 of 180 customers prefer online ordering. If you pick one of them at random, what is the probability that this customer prefers online ordering?</p></statement>
+        <answer><p><m>0.25</m>.</p></answer>
+        <solution><p><m>\frac{45}{180} = \frac{1}{4} = 0.25</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+</chapter>

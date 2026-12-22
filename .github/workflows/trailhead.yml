@@ -1,0 +1,33 @@
+# Builds the Trailhead review lessons for MA 122.
+# To run it: Actions tab > "Build Trailhead" > Run workflow.
+# When it finishes, download Trailhead-Website from the bottom of the run's page.
+name: Build Trailhead
+on:
+    workflow_dispatch:
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        container: oscarlevin/pretext-full
+        steps:
+            - name: Checkout source
+              uses: actions/checkout@v4
+
+            - name: Install PreTeXt
+              # lxml 6.1 and later cannot read PreTeXt 2.47.1's style files
+              run: pip install -r requirements.txt "lxml<6.1"
+
+            - name: Set up node
+              uses: actions/setup-node@v4
+              with:
+                  node-version: '22'
+
+            - name: Build website
+              run: pretext build trailhead-web
+
+            - name: Save website
+              uses: actions/upload-artifact@v4
+              with:
+                  name: Trailhead-Website
+                  path: output/trailhead-web
+

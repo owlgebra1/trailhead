@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<chapter xml:id="chap-poly">
+  <title>Polynomials and Rational Functions</title>
+
+  <section xml:id="factoring">
+    <title>Factoring and Quadratic Equations</title>
+    <introduction>
+      <p>To find where a derivative is <m>0</m>, you will usually have to factor.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p><term>First, take out any common factor:</term> <m>6x^3 - 9x^2 = 3x^2(2x - 3)</m>.</p></li>
+        <li><p><term>Trinomials:</term> <m>x^2 + bx + c = (x + m)(x + n)</m>, where <m>mn = c</m> and <m>m + n = b</m>.</p></li>
+        <li><p><term>Difference of squares:</term> <m>a^2 - b^2 = (a - b)(a + b)</m>.</p></li>
+        <li><p><term>Zero product property:</term> if <m>AB = 0</m>, then <m>A = 0</m> or <m>B = 0</m>.</p></li>
+        <li><p><term>Quadratic formula:</term> if <m>ax^2 + bx + c = 0</m> and <m>a \ne 0</m>, then <md>x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}.</md></p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="factoring-example-1">
+      <statement><p>Solve <m>2x^3 - 10x^2 + 12x = 0</m>.</p></statement>
+      <solution><p>Take out <m>2x</m>: <m>2x(x^2 - 5x + 6) = 0</m>. Factor the rest: <m>2x(x - 2)(x - 3) = 0</m>. The solutions are <m>x = 0</m>, <m>x = 2</m>, and <m>x = 3</m>.</p></solution>
+    </example>
+    <example xml:id="factoring-example-2">
+      <statement><p>Solve <m>x^2 - 4x + 1 = 0</m>.</p></statement>
+      <solution><p>This does not factor with whole numbers, so use the quadratic formula: <md>x = \frac{4 \pm \sqrt{16 - 4}}{2} = \frac{4 \pm 2\sqrt{3}}{2} = 2 \pm \sqrt{3}.</md></p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>Do not divide both sides by <m>x</m>, because you would lose the solution <m>x = 0</m>. Take out the common factor instead.</p>
+    </warning>
+    <exercises xml:id="factoring-practice">
+      <title>Practice</title>
+      <exercise xml:id="factoring-q1">
+        <statement><p>Factor <m>x^2 + 7x + 12</m>.</p></statement>
+        <answer><p><m>(x + 3)(x + 4)</m>.</p></answer>
+        <solution><p><m>3 \cdot 4 = 12</m> and <m>3 + 4 = 7</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="factoring-q2">
+        <statement><p>Factor <m>4x^2 - 49</m>.</p></statement>
+        <answer><p><m>(2x - 7)(2x + 7)</m>.</p></answer>
+        <solution><p>This is a difference of squares: <m>(2x)^2 - 7^2</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="factoring-q3">
+        <statement><p>Solve <m>x^2 - 3x - 10 = 0</m>.</p></statement>
+        <answer><p><m>x = 5</m> or <m>x = -2</m>.</p></answer>
+        <solution><p><m>(x - 5)(x + 2) = 0</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="factoring-q4">
+        <statement><p>Solve <m>3x^2 = 12x</m>.</p></statement>
+        <answer><p><m>x = 0</m> or <m>x = 4</m>.</p></answer>
+        <solution><p><m>3x^2 - 12x = 3x(x - 4) = 0</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="factoring-q5">
+        <statement><p>Solve <m>2x^2 + 3x - 1 = 0</m>.</p></statement>
+        <answer><p><m>x = \frac{-3 \pm \sqrt{17}}{4}</m>.</p></answer>
+        <solution><p><m>b^2 - 4ac = 9 + 8 = 17</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="factoring-q6">
+        <statement><p>Factor completely: <m>x e^x - 5e^x</m>.</p></statement>
+        <answer><p><m>e^x(x - 5)</m>.</p></answer>
+        <solution><p>The common factor is <m>e^x</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="quadratic">
+    <title>Quadratic Functions</title>
+    <introduction>
+      <p>Revenue and profit are often quadratic, and the vertex gives the greatest value.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>The graph of <m>f(x) = ax^2 + bx + c</m> is a <term>parabola</term>. It opens up if <m>a \gt 0</m> and down if <m>a \lt 0</m>.</p></li>
+        <li><p>The <term>vertex</term> is at <m>x = -\dfrac{b}{2a}</m>. Substitute this value into <m>f</m> to find its height.</p></li>
+        <li><p><term>Vertex form:</term> <m>f(x) = a(x - h)^2 + k</m> has its vertex at <m>(h, k)</m>.</p></li>
+        <li><p>If <m>a \lt 0</m>, the vertex is the highest point. If <m>a \gt 0</m>, it is the lowest point.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="quadratic-example-1">
+      <statement><p>Find the vertex of <m>f(x) = 2x^2 - 12x + 7</m>.</p></statement>
+      <solution><p><m>x = -\frac{-12}{2(2)} = 3</m>, and <m>f(3) = 18 - 36 + 7 = -11</m>. The vertex is <m>(3, -11)</m>, the lowest point.</p></solution>
+    </example>
+    <example xml:id="quadratic-example-2">
+      <statement><p>Revenue is <m>R(q) = 48q - 0.2q^2</m>. What quantity gives the greatest revenue?</p></statement>
+      <solution><p>Here <m>a = -0.2</m>, so the parabola opens down. The vertex is at <m>q = -\frac{48}{2(-0.2)} = 120</m>, and <m>R(120) = 5760 - 2880 = 2880</m>. The greatest revenue is $2880, from 120 items.</p></solution>
+    </example>
+    <figure xml:id="fig-vertex">
+      <caption><m>R(q) = 48q - 0.2q^2</m></caption>
+      <image source="vertex" width="72%">
+        <description><p>The parabola R(q) = 48q - 0.2 q squared.  It opens downward from (0, 0) to (240, 0), with its highest point marked at (120, 2880).</p></description>
+      </image>
+    </figure>
+    <warning>
+      <title>Common mistake</title>
+      <p>The vertex formula gives the <em>input</em>. You still have to compute the output to get the maximum or minimum value.</p>
+    </warning>
+    <exercises xml:id="quadratic-practice">
+      <title>Practice</title>
+      <exercise xml:id="quadratic-q1">
+        <statement><p>Does <m>f(x) = -3x^2 + 5x - 1</m> have a highest point or a lowest point?</p></statement>
+        <answer><p>A highest point.</p></answer>
+        <solution><p><m>a = -3 \lt 0</m>, so the parabola opens down.</p></solution>
+      </exercise>
+      <exercise xml:id="quadratic-q2">
+        <statement><p>Find the vertex of <m>f(x) = x^2 + 8x + 10</m>.</p></statement>
+        <answer><p><m>(-4, -6)</m>.</p></answer>
+        <solution><p><m>x = -\frac{8}{2} = -4</m>, and <m>f(-4) = 16 - 32 + 10 = -6</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="quadratic-q3">
+        <statement><p>Find the vertex of <m>f(x) = -2(x - 5)^2 + 9</m>.</p></statement>
+        <answer><p><m>(5, 9)</m>.</p></answer>
+        <solution><p>Read it from the vertex form.</p></solution>
+      </exercise>
+      <exercise xml:id="quadratic-q4">
+        <statement><p>Profit is <m>\pi(q) = -q^2 + 80q - 700</m>. Find the greatest profit and the quantity that gives it.</p></statement>
+        <answer><p>$900, at <m>q = 40</m>.</p></answer>
+        <solution><p><m>q = -\frac{80}{2(-1)} = 40</m>, and <m>-1600 + 3200 - 700 = 900</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="quadratic-q5">
+        <statement><p>For the same profit function, find the break-even quantities.</p></statement>
+        <answer><p><m>q = 10</m> and <m>q = 70</m>.</p></answer>
+        <solution><p><m>-(q^2 - 80q + 700) = -(q - 10)(q - 70)</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="quadratic-q6">
+        <statement><p>Find a formula for the parabola with vertex <m>(1, 4)</m> that passes through <m>(3, 0)</m>.</p></statement>
+        <answer><p><m>f(x) = -(x - 1)^2 + 4</m>.</p></answer>
+        <solution><p><m>0 = a(3 - 1)^2 + 4</m>, so <m>4a = -4</m> and <m>a = -1</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="polynomial">
+    <title>Polynomial Functions</title>
+    <introduction>
+      <p>The derivative of a polynomial is another polynomial, so these are the first functions you will differentiate.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>A <term>polynomial</term> is a sum of terms <m>a x^n</m>, where each <m>n</m> is a whole number (<m>0, 1, 2, \ldots</m>).</p></li>
+        <li><p>The <term>degree</term> is the highest power. The <term>leading term</term> is the term with that power.</p></li>
+        <li><p><term>End behavior</term> (what happens far to the left and right) depends only on the leading term.</p></li>
+        <li><p>If <m>(x - r)</m> is a factor, then <m>r</m> is a <term>zero</term> and <m>(r, 0)</m> is an <m>x</m>-intercept. The graph crosses the axis there if the factor appears an odd number of times, and touches without crossing if it appears an even number of times.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="polynomial-example-1">
+      <statement><p>Describe the end behavior of <m>f(x) = -2x^3 + 50x^2 + 7</m>.</p></statement>
+      <solution><p>The leading term is <m>-2x^3</m>. As <m>x \to \infty</m>, <m>f(x) \to -\infty</m>. As <m>x \to -\infty</m>, <m>f(x) \to \infty</m>.</p></solution>
+    </example>
+    <example xml:id="polynomial-example-2">
+      <statement><p>Find the zeros of <m>f(x) = x^2(x - 4)</m> and say what the graph does at each one.</p></statement>
+      <solution><p>The zeros are <m>x = 0</m> and <m>x = 4</m>. The factor <m>x</m> appears twice, so the graph touches the axis at <m>0</m> without crossing. The factor <m>x - 4</m> appears once, so the graph crosses at <m>4</m>.</p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>The leading term is the one with the highest <em>power</em>, not the first one written and not the one with the biggest coefficient.</p>
+    </warning>
+    <exercises xml:id="polynomial-practice">
+      <title>Practice</title>
+      <exercise xml:id="polynomial-q1">
+        <statement><p>Find the degree and leading term of <m>f(x) = 5 - 3x + 8x^4 - x^2</m>.</p></statement>
+        <answer><p>Degree <m>4</m>, leading term <m>8x^4</m>.</p></answer>
+        <solution><p>The highest power is <m>x^4</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="polynomial-q2">
+        <statement><p>Is <m>f(x) = x^2 + \sqrt{x}</m> a polynomial?</p></statement>
+        <answer><p>No.</p></answer>
+        <solution><p><m>\sqrt{x} = x^{1/2}</m>, and <m>\frac{1}{2}</m> is not a whole number.</p></solution>
+      </exercise>
+      <exercise xml:id="polynomial-q3">
+        <statement><p>Describe the end behavior of <m>f(x) = 3x^4 - 100x</m>.</p></statement>
+        <answer><p><m>f(x) \to \infty</m> in both directions.</p></answer>
+        <solution><p>The leading term <m>3x^4</m> is positive and large at both ends.</p></solution>
+      </exercise>
+      <exercise xml:id="polynomial-q4">
+        <statement><p>Find the zeros of <m>f(x) = x^3 - 9x</m>.</p></statement>
+        <answer><p><m>0</m>, <m>3</m>, and <m>-3</m>.</p></answer>
+        <solution><p><m>x(x^2 - 9) = x(x - 3)(x + 3)</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="polynomial-q5">
+        <statement><p>Expand <m>(x + 2)(x^2 - 3x + 1)</m>.</p></statement>
+        <answer><p><m>x^3 - x^2 - 5x + 2</m>.</p></answer>
+        <solution><p><m>x^3 - 3x^2 + x + 2x^2 - 6x + 2</m>, then combine like terms.</p></solution>
+      </exercise>
+      <exercise xml:id="polynomial-q6">
+        <statement><p>Does the graph of <m>f(x) = (x - 1)^2(x + 3)</m> cross the <m>x</m>-axis at <m>x = 1</m>?</p></statement>
+        <answer><p>No, it only touches the axis there.</p></answer>
+        <solution><p>The factor <m>x - 1</m> appears an even number of times.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="rational-expr">
+    <title>Simplifying Rational Expressions</title>
+    <introduction>
+      <p>The quotient rule leaves you with a rational expression to simplify.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>A <term>rational expression</term> is a quotient of polynomials. To simplify, factor the numerator and denominator completely, and then cancel common factors.</p></li>
+        <li><p>To add or subtract, rewrite both with a common denominator.</p></li>
+        <li><p>A canceled factor still limits the domain: the original denominator cannot be <m>0</m>.</p></li>
+        <li><p>You can split a sum in the numerator, <m>\frac{a + b}{c} = \frac{a}{c} + \frac{b}{c}</m>, but you cannot split a sum in the denominator.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="rational-expr-example-1">
+      <statement><p>Simplify <m>\dfrac{x^2 - 9}{x^2 - x - 6}</m>.</p></statement>
+      <solution><p><md>\frac{(x - 3)(x + 3)}{(x - 3)(x + 2)} = \frac{x + 3}{x + 2}, \quad x \ne 3.</md></p></solution>
+    </example>
+    <example xml:id="rational-expr-example-2">
+      <statement><p>Simplify <m>\dfrac{(x + 1)(2x) - x^2(1)}{(x + 1)^2}</m>, a typical result of the quotient rule.</p></statement>
+      <solution><p>Multiply out the numerator: <m>2x^2 + 2x - x^2 = x^2 + 2x</m>. So the expression is <md>\frac{x^2 + 2x}{(x + 1)^2} = \frac{x(x + 2)}{(x + 1)^2}.</md></p></solution>
+    </example>
+    <warning>
+      <title>Common mistake</title>
+      <p>In <m>\frac{x^2 - 9}{x^2 - x - 6}</m> you cannot cancel the <m>x^2</m>s. They are terms, not factors.</p>
+    </warning>
+    <exercises xml:id="rational-expr-practice">
+      <title>Practice</title>
+      <exercise xml:id="rational-expr-q1">
+        <statement><p>Simplify <m>\dfrac{x^2 + 5x}{x}</m>.</p></statement>
+        <answer><p><m>x + 5</m>, for <m>x \ne 0</m>.</p></answer>
+        <solution><p><m>\frac{x(x + 5)}{x} = x + 5</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="rational-expr-q2">
+        <statement><p>Simplify <m>\dfrac{x^2 - 4}{x - 2}</m>.</p></statement>
+        <answer><p><m>x + 2</m>, for <m>x \ne 2</m>.</p></answer>
+        <solution><p><m>\frac{(x - 2)(x + 2)}{x - 2} = x + 2</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="rational-expr-q3">
+        <statement><p>Write <m>\frac{1}{x} + \frac{1}{x + 1}</m> as a single fraction.</p></statement>
+        <answer><p><m>\frac{2x + 1}{x(x + 1)}</m>.</p></answer>
+        <solution><p><m>\frac{(x + 1) + x}{x(x + 1)}</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="rational-expr-q4">
+        <statement><p>Simplify <m>\dfrac{\frac{1}{x + h} - \frac{1}{x}}{h}</m>.</p></statement>
+        <answer><p><m>\frac{-1}{x(x + h)}</m>, for <m>h \ne 0</m>.</p></answer>
+        <solution><p>The numerator is <m>\frac{x - (x + h)}{x(x + h)} = \frac{-h}{x(x + h)}</m>. Then divide by <m>h</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="rational-expr-q5">
+        <statement><p>Split <m>\dfrac{x^3 - 4x + 6}{x}</m> into separate terms.</p></statement>
+        <answer><p><m>x^2 - 4 + \frac{6}{x}</m>.</p></answer>
+        <solution><p>Divide each term of the numerator by <m>x</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="rational-expr-q6">
+        <statement><p>Simplify <m>\dfrac{(q + 10)(200) - 200q(1)}{(q + 10)^2}</m>.</p></statement>
+        <answer><p><m>\frac{2000}{(q + 10)^2}</m>.</p></answer>
+        <solution><p><m>200q + 2000 - 200q = 2000</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+
+  <section xml:id="rational-fn">
+    <title>Rational Functions</title>
+    <introduction>
+      <p>Average cost is a rational function of the quantity.</p>
+    </introduction>
+    <assemblage>
+      <title>Remember</title>
+      <p><ul>
+        <li><p>A <term>rational function</term> is a quotient of polynomials, <m>r(x) = \frac{p(x)}{q(x)}</m>. Its domain leaves out the zeros of <m>q</m>.</p></li>
+        <li><p>After you cancel common factors, each zero of the denominator gives a <term>vertical asymptote</term>. A factor that cancels completely gives a <term>hole</term> instead.</p></li>
+        <li><p><term>Horizontal asymptote:</term> compare degrees. If the denominator has the higher degree, it is <m>y = 0</m>. If the degrees are equal, it is <m>y = </m> the ratio of the leading coefficients. If the numerator has the higher degree, there is none.</p></li>
+      </ul></p>
+    </assemblage>
+    <example xml:id="rational-fn-example-1">
+      <statement><p>Find the asymptotes of <m>r(x) = \dfrac{6x + 1}{2x - 8}</m>.</p></statement>
+      <solution><p>The denominator is <m>0</m> at <m>x = 4</m> and the numerator is not, so <m>x = 4</m> is a vertical asymptote. The degrees are equal, so the horizontal asymptote is <m>y = \frac{6}{2} = 3</m>.</p></solution>
+    </example>
+    <example xml:id="rational-fn-example-2">
+      <statement><p>The average cost of <m>q</m> units is <m>A(q) = \dfrac{500 + 4q}{q}</m>. What happens to it as <m>q</m> becomes large?</p></statement>
+      <solution><p>The degrees are equal, so the horizontal asymptote is <m>y = 4</m>. We can also see this from <m>A(q) = \frac{500}{q} + 4</m>. The fixed cost is spread over more units, so the average cost approaches $4 per unit.</p></solution>
+    </example>
+    <figure xml:id="fig-avgcost">
+      <caption><m>A(q) = \frac{500}{q} + 4</m> and its horizontal asymptote</caption>
+      <image source="avgcost" width="72%">
+        <description><p>The graph of average cost A(q) = 500/q + 4 for positive q.  The curve falls steeply at first and then levels off toward the dashed horizontal line at height 4.</p></description>
+      </image>
+    </figure>
+    <warning>
+      <title>Common mistake</title>
+      <p>Factor and cancel first. <m>\frac{x^2 - 4}{x - 2}</m> has a hole at <m>x = 2</m>, not a vertical asymptote.</p>
+    </warning>
+    <exercises xml:id="rational-fn-practice">
+      <title>Practice</title>
+      <exercise xml:id="rational-fn-q1">
+        <statement><p>Find the domain of <m>r(x) = \dfrac{x + 1}{x^2 - 5x + 6}</m>.</p></statement>
+        <answer><p>All real numbers except <m>2</m> and <m>3</m>.</p></answer>
+        <solution><p><m>x^2 - 5x + 6 = (x - 2)(x - 3)</m>.</p></solution>
+      </exercise>
+      <exercise xml:id="rational-fn-q2">
+        <statement><p>Find the vertical asymptote of <m>r(x) = \dfrac{5}{x + 7}</m>.</p></statement>
+        <answer><p><m>x = -7</m>.</p></answer>
+        <solution><p>The denominator is <m>0</m> at <m>x = -7</m> and the numerator is not.</p></solution>
+      </exercise>
+      <exercise xml:id="rational-fn-q3">
+        <statement><p>Find the horizontal asymptote of <m>r(x) = \dfrac{3x^2 - 1}{4x^2 + x}</m>.</p></statement>
+        <answer><p><m>y = \frac{3}{4}</m>.</p></answer>
+        <solution><p>The degrees are equal, so use the leading coefficients.</p></solution>
+      </exercise>
+      <exercise xml:id="rational-fn-q4">
+        <statement><p>Find the horizontal asymptote of <m>r(x) = \dfrac{2x + 5}{x^2 + 1}</m>.</p></statement>
+        <answer><p><m>y = 0</m>.</p></answer>
+        <solution><p>The denominator has the higher degree.</p></solution>
+      </exercise>
+      <exercise xml:id="rational-fn-q5">
+        <statement><p>Does <m>r(x) = \dfrac{x^2 - x}{x - 1}</m> have a hole or a vertical asymptote at <m>x = 1</m>?</p></statement>
+        <answer><p>A hole.</p></answer>
+        <solution><p><m>\frac{x(x - 1)}{x - 1} = x</m> for <m>x \ne 1</m>, so the factor cancels.</p></solution>
+      </exercise>
+      <exercise xml:id="rational-fn-q6">
+        <statement><p>Cost is <m>C(q) = 1200 + 15q</m>. Find the average cost of 100 units, and the value that average cost approaches as <m>q</m> grows.</p></statement>
+        <answer><p>$27 per unit; it approaches $15 per unit.</p></answer>
+        <solution><p><m>\frac{1200 + 1500}{100} = 27</m>, and <m>\frac{1200}{q} + 15 \to 15</m>.</p></solution>
+      </exercise>
+    </exercises>
+  </section>
+</chapter>

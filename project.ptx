@@ -41,5 +41,8 @@
             source="apc-activity-workbook.ptx"
             publication="publication-workbook.ptx"
             xsl="apc-activity-workbook.xsl" />
+    <!-- Trailhead: review lessons for MA 122 -->
+    <target name="trailhead-web" format="html" source="trailhead.ptx"
+            publication="publication-trailhead.ptx" />
   </targets>
 </project>
